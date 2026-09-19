@@ -1,0 +1,45 @@
+---
+title: "Flux Chemistry (No-Clean vs. Water-Soluble vs. Rosin)"
+type: concept
+tags: [flux, no-clean, water-soluble, rosin, j-std-004]
+sources: [differences-between-water-soluble-and-no-clean-solder-paste, solder-paste-wikipedia, solder-paste-type-3-vs-type-4-vs-type-5-pcbcart, solder-paste-working-with-fine-pitch-components-and-their-application-aivon-pcb, back-to-the-basics-flux-mte-solutions-inc, choosing-the-correct-flux-types-and-their-advantages-disadvantages, how-to-choose-the-best-flux-for-soldering-electronics-jlcpcb, how-to-select-solder-paste-flux-pcbcart, flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac, j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder, what-a-j-std-004-classification-of-or-means-and-what-it-doesn-t-mean, the-ipc-j-std-004-defines-solder-flux-classification-by-applying-several-different-test-results-to-a, optimizing-type-7-solder-paste-formulation-and-compatibility-with-assembly-technology-for-sub-75um-s, solder-paste-sierra-circuits]
+last_updated: 2026-09-19
+---
+
+# Flux Chemistry (No-Clean vs. Water-Soluble vs. Rosin)
+
+## Definition
+Solder flux is the oxide-removing, wetting-enabling component of solder paste (it also lowers the molten solder's surface tension and shields against re-oxidation). In practice fluxes are grouped into three families by residue/cleaning behavior — rosin-based, water-soluble, and no-clean — and the choice governs post-reflow cleaning requirements, corrosion risk, cost, and suitability for reliability-critical applications.
+
+**Correction (2026-09-19)**: an earlier version of this page said IPC J-STD-004 itself classifies flux into these three families. Later sources show J-STD-004 classifies by **composition (RO/RE/OR/IN), activity (L/M/H) and halide content (0/1)**, and that the three practical families do not map one-to-one onto those codes (e.g. low-residue no-clean pastes are classed OR). See [[FluxClassification]].
+
+## Key Aspects
+- **Rosin-based**: made from natural pine-tree rosin extract; cleanable with solvent (potentially including chlorofluorocarbons) or saponifying flux remover if required.
+- **Water-soluble**: organic-material/glycol-based, more-polar activators (organic acids, amine compounds); highly active — strongly removes oxide from severely oxidized pads — but leaves substantial residue that **must** be cleaned (a three-step wash: pre-wash, main wash, rinse; >30 min) or it risks corroding the board/components (especially aluminum substrates, where special anti-corrosion formulas are needed). Requires capital investment in cleaning equipment, deionized water, and solvents — [[differences-between-water-soluble-and-no-clean-solder-paste]] estimates 5–8% of total manufacturing cost for high-volume lines with a dedicated cleaning line.
+- **No-clean**: uses synthetic resins (e.g. hydrogenated rosin) and thixotropic agents (e.g. castor-oil derivatives); mild but efficient activity; leaves only ~1/10th the residue of water-soluble flux, mostly inert, requiring no cleaning step — the mainstream global default (cited at 75% of the 2023 solder-paste market), especially in consumer electronics, 5G/AI high-density packaging, and flexible PCBs. Halogen-free no-clean flux (ROL0 per J-STD-004B) shows <0.05% trace chloride in reflowed residue with no added halides. Requires very clean pads and high print accuracy — residual particles risk reliability issues, especially on sub-0.3 mm micro pads.
+- **High-reliability use cases retaining water-soluble flux**: medical implantables, aerospace, automotive engine-control modules, semiconductor flip-chip packaging (residue control <1 ppm), and new-energy-vehicle power modules (ionic-contamination-sensitive, high-voltage). In the US specifically, water-soluble paste remains relatively common compared to most other countries, per [[solder-paste-wikipedia]].
+- **Cost comparison**: water-soluble runs 10–20% more per unit than no-clean, plus cleaning-line capital/operating cost; no-clean is 10–20% cheaper per unit and can improve automated-line yield 3–5% by eliminating the cleaning step (cited example: ~RMB 200,000/year saved on a 100,000-board/month line).
+- **RoHS alignment**: no-clean's halogen-free residue profile aligns with RoHS environmental goals — see [[RoHS]].
+
+## Additional detail (added 2026-09-19)
+- **Solids content**: low-solids/no-clean 2–8% (JLCPCB: 2–5%); reduced-solids rosin 15–20% and full-solids rosin 35–45% (JLCPCB: rosin 15–25%); water-soluble 11–35% ([[choosing-the-correct-flux-types-and-their-advantages-disadvantages]], [[how-to-choose-the-best-flux-for-soldering-electronics-jlcpcb]]). Flux is only ~10–12% of paste by weight per the unverified deep-research report, but sets print, tack, wetting and reliability behavior.
+- **Rosin grades**: R (minimum activity, clean solderable surfaces), RMA (mildly activated; military/medical/aerospace), RA (activated; conductive residue needs solvent removal) ([[how-to-select-solder-paste-flux-pcbcart]]).
+- **No-clean residue rules**: the rosin/resin encapsulates leftover activator; never clean partially — an incompatible solvent can break the encapsulant without removing the activator ([[back-to-the-basics-flux-mte-solutions-inc]]). Low-solids fluxes are not necessarily no-clean for every product; end-use environment decides. No-clean residue can foul ICT/ATE probes and degrade conformal-coating adhesion.
+- **Ultra-low-residue (ULR) and OR no-clean**: 0–10% residue (vs. 20–60% for conventional no-clean), no cleaning, good underfill/mold-compound compatibility ([[optimizing-type-7-solder-paste-formulation-and-compatibility-with-assembly-technology-for-sub-75um-s]]); classed OR under J-STD-004 ([[what-a-j-std-004-classification-of-or-means-and-what-it-doesn-t-mean]]).
+- **Semi-aqueous / saponifier-cleanable flux**: lower surface tension than pure DI water lets it clean under ~60 µm standoffs and <100 µm pitch where water-soluble residue removal fails (cleaning test: 95% DI water / 5% semi-aqueous solution, 50 °C, 7 min sonication).
+- **Water-soluble hazards**: corrosion visible within ~2 h, dendritic growth, need for monitored washing and ionic-contamination testing (Ionograph/Omegameter), cleaning within 2–4 h (DI water 50–70 °C, 3–5 min); attacks equipment. Some sources advise avoiding it where possible ([[choosing-the-correct-flux-types-and-their-advantages-disadvantages]], [[how-to-choose-the-best-flux-for-soldering-electronics-jlcpcb]]); paste-focused sources retain it for high-reliability use.
+- **Halide effects and testing history**: halides speed soldering but risk corrosion/electromigration; the halide test changed between 1995 and 2011, so an older ROL0 may be ROL1/ROM1 under current methods ([[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]]).
+- **Process fit**: reflow at 240–250 °C for SAC305 demands thermally stable flux (early burn-out → poor wetting/graping); flux is hygroscopic (spatter, solder balls); rework needs no-clean fluxes that pass SIR when dry without high-temperature activation ([[the-ipc-j-std-004-defines-solder-flux-classification-by-applying-several-different-test-results-to-a]]). Tacky flux for SMT rework: 50,000–150,000 cps, 4–8 h tack time.
+
+## Connections
+- [[FluxClassification]] — the J-STD-004 designator system.
+- [[SolderPaste]] — flux chemistry is a core formulation axis alongside alloy composition and powder particle size.
+- [[SolderPasteRheology]] — no-clean paste's thixotropic-agent additives (castor-oil derivatives) tie into the paste's shear-thinning printing behavior already characterized from the rheology/wetting source.
+- [[RoHS]] — no-clean's halogen-free ROL0 classification as a RoHS-compliance pathway.
+- [[IPC]] — J-STD-004/004B is the governing standard for this classification.
+
+## Sources
+- [[differences-between-water-soluble-and-no-clean-solder-paste]] — primary comparison of composition, residue, application scenarios, and cost between the two flux families.
+- [[solder-paste-wikipedia]] — official J-STD-004 three-way classification (rosin, water-soluble, no-clean) and the ROL0 halogen-free designation.
+- [[solder-paste-type-3-vs-type-4-vs-type-5-pcbcart]], [[solder-paste-working-with-fine-pitch-components-and-their-application-aivon-pcb]] — brief mentions of flux-type selection as one factor among several in overall paste selection.
+- Added 2026-09-19: [[back-to-the-basics-flux-mte-solutions-inc]], [[choosing-the-correct-flux-types-and-their-advantages-disadvantages]], [[how-to-choose-the-best-flux-for-soldering-electronics-jlcpcb]], [[how-to-select-solder-paste-flux-pcbcart]], [[flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac]], [[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]], [[what-a-j-std-004-classification-of-or-means-and-what-it-doesn-t-mean]], [[the-ipc-j-std-004-defines-solder-flux-classification-by-applying-several-different-test-results-to-a]], [[optimizing-type-7-solder-paste-formulation-and-compatibility-with-assembly-technology-for-sub-75um-s]], [[solder-paste-sierra-circuits]].
