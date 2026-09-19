@@ -6,9 +6,87 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Overview](overview.md) — living synthesis across all sources
 
 ## Sources
+- [Low Temperature Reflow of Antioxidant Multicomponent Solder Paste on Copper Substrates](sources/1-s2-0-s2238785425015303-main-pdf.md) — SnBiInZnAg solder nanoparticles: Ag/Zn doping cuts oxidation ~20%, IMC growth and mechanical properties for low-temp advanced packaging.
+- [The Solder Paste Printing Process: Critical Parameters, Defect Scenarios, Specifications, and Cost Reduction](sources/43-thesolderpasteprintingprocess-criticalparameters-defectscenarios-specifications-andcostreduction-.md) — production-line study of stencil-printing parameters, SPI measurement, and post-reflow defect correlation with a CoPQ-based specification method.
+- [Study on the Reliability of Sn–Bi Composite Solder Pastes with Thermosetting Epoxy under Thermal Cycling and Humidity Treatment](sources/crystals-11-00733-pdf.md) — epoxy-reinforced Sn-Bi paste improves solder joint shear strength before and after JEDEC thermal cycling/humidity aging.
+- [The Impact of Reduced Solder Alloy Powder Size on Solder Paste Print Performance](sources/e39-s05-03-timothy-o-neil-pdf.md) — DOE comparing T4/T5/T6 SAC305 paste transfer efficiency, aperture shape, pad definition, and fresh-vs-aged storage effects.
+- [The Solder Paste Printing Process (Operator Training)](sources/ipc-smt-paste-printing-process-ipc-610-common-smt-paste-printing-defects-and-trouble-shoots.md) — operator-training walkthrough of stencil/squeegee mechanics, automatic/semi-automatic printer operation, and paste handling (leaded paste).
+- [Surface Mount Component Placement (Pick-and-Place) Process and Troubleshooting (Operator Training)](sources/ipc-smt-pick-and-place-process-and-troubleshooting.md) — operator-training walkthrough of component packaging, placement machine setup/operation, troubleshooting, and preventive maintenance.
+- [Rheology and Wetting Characterizations of Flux and Solder Paste for BGA Packages](sources/rehology-wetting-characterizations-flux-smta-pdf.md) — shear/extensional viscosity and wetting-balance characterization of flux/paste; links material properties to Head-and-Pillow and Non-Wet Open BGA defects.
+- [Differences Between Lead-Free and Leaded Solder Paste in SMT Manufacturing](sources/differences-between-lead-free-and-leaded-solder-paste-in-smt-manufacturing.md) — vendor blog comparing SAC vs. Sn-Pb paste on composition, melting point, mechanical properties, RoHS/WEEE drivers, and cost.
+- [Differences Between Water-Soluble and No-Clean Solder Paste](sources/differences-between-water-soluble-and-no-clean-solder-paste.md) — flux-chemistry comparison: composition, residue/cleaning, high-reliability use cases, cost, and market trend (no-clean ~75% share).
+- [Kester SAC305 Technical Data Sheet](sources/kester-sac305.md) — wave/selective-soldering SAC305 solder bar TDS: alloy spec, process parameters, and wave-bath contamination action levels.
+- [Solder Paste Inspection (SPI): A Complete Guide to Process Control in SMT Assembly](sources/solder-paste-inspection-spi-a-complete-guide-to-process-control-in-smt-assembly.md) — introductory SPI workflow and 3D-imaging principle; partial tolerance table (source truncated).
+- [Solder Paste Storage & Handling: Best Practices (Indium Corporation)](sources/solder-paste-storage-handling-best-practices-indium-corporation.md) — interview-format guidance on refrigeration, conditioning, pot/stencil life, and partial-container reuse.
+- [Solder Paste: Type 3 vs Type 4 vs Type 5 (PCBCart)](sources/solder-paste-type-3-vs-type-4-vs-type-5-pcbcart.md) — IPC J-STD-005 particle-size types mapped to pitch/aperture application guidance and selection factors.
+- [Solder Paste (Wikipedia)](sources/solder-paste-wikipedia.md) — foundational reference: full J-STD-005/J-STD-004 tables, named rheological properties, storage, defects, SPI vendors.
+- [Solder Paste: Working With Fine Pitch Components and Their Application](sources/solder-paste-working-with-fine-pitch-components-and-their-application-aivon-pcb.md) — hobbyist-oriented fine-pitch paste/stencil selection, reflow, and troubleshooting guide.
+- [Troubleshooting Reflow Soldering Defects: A Practical Guide for Engineers](sources/troubleshooting-reflow-soldering-defects-a-practical-guide-for-engineers-allpcb.md) — names bridging/tombstoning/solder-balling as focal defects; cause/solution detail lost to scrape truncation.
+
+### Sources added 2026-09-19 — jetting, dispensing and fine-powder printing
+- [Precision Jetting of Solder Paste – A Versatile Tool for Small Volume Production (Fraunhofer IZM)](sources/precision-jetting-of-solder-paste-a-versatile-tool-for-small-volume-production-imapsource-proceeding.md) — 2014 rheology study of printable vs. dispensable vs. jettable pastes; flux content and shear rates decide processability.
+- [Solder Paste Perfection at Jet Speed (Mycronic)](sources/the-perfect-solder-paste-mycronic.md) — MY700 jet printer with pad-referenced 3D SPI and closed-loop paste repair (vendor article, 2022).
+- [Solder Paste Jetting and Jet Printing Solution (Essemtec AG)](sources/solder-paste-jetting-and-jet-printing-solution-essemtec-ag.md) — Shockwave jet valve specs and all-in-one platform (manufacturer page).
+- [Solder Paste Jetting – Essemtec (Sinerji Grup)](sources/solder-paste-jetting-essemtec-sinerji-grup.md) — reseller copy of the Essemtec page; spec discrepancies (1.1M vs. 1.46M dots/h).
+- [The Benefits of an All-in-One Solution: Pick and Place, Jet Printer and Glue Jetter (Essemtec white paper)](sources/the-benefits-of-an-all-in-one-solution-pick-and-place-jet-printer-and-glue-jetter-in-one-machine-for.md) — combined placement/jetting for lot-size-1; three jet settings by pitch.
+- [Indium's New Type 6 Jetting Solder Paste (PicoShot NC-6M)](sources/indium-corporations-new-type-6-jetting-solder-paste-hits-market.md) — no-clean halogen-free Type 6 SAC305 jetting paste co-developed with Mycronic.
+- [J8 No Clean Jetting Solder Paste (AIM Solder)](sources/j8-no-clean-jetting-solder-paste.md) — T6 jetting paste, ≥200 µm deposits, claimed <5% BGA voiding.
+- [Solder Paste Dispensing / Jetprinting Process (MBO)](sources/dispensing-jetprinting-solder-paste-mbo.md) — jetting paste line and a 16-alloy melting-point table.
+- [Jet Printing & Dispensing Solder Paste Solutions (Inventec)](sources/jet-printing-dispensing-solder-paste-solutions-inventec-performance-chemicals.md) — generic jet vs. dispense FAQ; product specs stripped.
+- [Optimizing Type 7 Solder Paste for Sub-75µm SiP (Indium)](sources/optimizing-type-7-solder-paste-formulation-and-compatibility-with-assembly-technology-for-sub-75um-s.md) — Type 7 at 60–90 µm apertures, laser-cut vs. electroform stencils, semi-aqueous-cleanable flux.
+
+### Sources added 2026-09-19 — flux and J-STD-004
+- [Back to the Basics: Flux (MTE Solutions)](sources/back-to-the-basics-flux-mte-solutions-inc.md) — no-clean vs. water-soluble and a plain-language J-STD-004 decoder.
+- [Choosing the Correct Flux (Selective Soldering Academy)](sources/choosing-the-correct-flux-types-and-their-advantages-disadvantages.md) — selective-soldering flux taxonomy, solids content, pros/cons.
+- [Flux Classification Part 1 (EPTAC)](sources/flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac.md) — J-STD-004 identification table and J-STD-001D flux rules (slides).
+- [What Is the Best Flux for Soldering Electronics? (JLCPCB)](sources/how-to-choose-the-best-flux-for-soldering-electronics-jlcpcb.md) — use-case flux picks with numeric specs; file truncated.
+- [How to Select Solder Paste Flux? (PCBCart)](sources/how-to-select-solder-paste-flux-pcbcart.md) — rosin/no-clean/water-soluble comparison and selection factors.
+- [J-STD-004B: Cored Solder Flux Q&A (Warton)](sources/j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder.md) — halide-test revision history 1995–2011 and flux reclassification table.
+- [AIM Solder Facebook Post: J-STD-004 Flux Classification](sources/the-ipc-j-std-004-defines-solder-flux-classification-by-applying-several-different-test-results-to-a.md) — short classification caption plus AIM handling tips; contradicted on IPC-A-610.
+- [What a J-STD-004 Classification of "OR" Means (Indium)](sources/what-a-j-std-004-classification-of-or-means-and-what-it-doesn-t-mean.md) — OR no-clean low-residue pastes; OR ≠ water-washable.
+
+### Sources added 2026-09-19 — powder size and paste fundamentals
+- [Solder Paste: Type 3 vs Type 4 vs Type 5 (FCT Solder)](sources/solder-paste-type-3-vs-type-4-vs-type-5.md) — transfer efficiency vs. area ratio and surface-area trade-offs (2018).
+- [Solder Powder Types 3 4 5 6 7… (Indium, 2010)](sources/solder-powder-types-3-4-5-6-7-indium-corporation.md) — provenance and test-method problems of IPC powder-type definitions.
+- [Understanding Solder Paste Powder Sizes (AIM)](sources/understanding-solder-paste-powder-sizes.md) — Types 1–10 and "largest size that works".
+- [What is Solder Paste? (KOKI)](sources/what-is-solder-paste-koki-company-limited.md) — composition, types table, 6–12 month refrigerated shelf life, three application methods.
+- [Solder Paste (Sierra Circuits)](sources/solder-paste-sierra-circuits.md) — classification, stencil design, fiducials, pin-in-paste overview.
+
+### Sources added 2026-09-19 — low-temperature Sn-Bi
+- [Improvement of Sn-Bi Low-Temperature Solder Paste by Adding Ag and In (Fitech)](sources/improvement-of-sn-bi-low-temperature-solder-paste-by-adding-ag-and-in.md) — Ag/In alloying summary: 66.2 MPa baseline, In >1.5% hurts.
+- [Low Melting Temperature Sn-Bi Solder: Alloying and Nanoparticle Addition (Kang et al., 2021)](sources/low-melting-temperature-sn-bi-solder-effect-of-alloying-and-nanoparticle-addition-on-the-microstruct.md) — review; only the abstract was captured in the raw file.
+
+### Sources added 2026-09-19 — unverified synthesis
+- [Advanced Solder Paste Technology: Deep-Research Report](sources/deep-research-report-advanced-solder-paste-technology-powder-metallurgy-chemical-classification-rheo.md) — uncited AI-style synthesis; several claims conflict with primary sources.
 
 ## Entities
+- [IPC (standards body)](entities/IPC.md) — electronics-industry standards association (J-STD-005, J-STD-004, IPC-7525/7527, IPC-A-610).
+- [JEDEC (standards body)](entities/JEDEC.md) — semiconductor standards body (JESD22-A104/A101 reliability testing, J-STD-020E moisture sensitivity).
+- [Indium Corporation](entities/IndiumCorporation.md) — solder-paste manufacturer; source of storage/handling best-practices guidance.
+- [Kester (MacDermid Alpha)](entities/Kester.md) — solder-alloy/flux brand; source of the SAC305 wave-soldering TDS.
+- [Essemtec](entities/Essemtec.md) — Swiss pick-and-place/jetting maker; all-in-one placement + solder-paste jetting platform.
+- [Mycronic](entities/Mycronic.md) — Swedish maker of MY500/MY700 jet printers and PI-series 3D SPI.
+- [AIM Solder](entities/AIMSolder.md) — solder/flux maker; J8 jetting paste and practical powder/flux/handling guidance.
 
 ## Concepts
+- [Solder Paste](concepts/SolderPaste.md) — suspension of solder metal in flux, printed/deposited and reflowed to form joints; conventional SMT and specialized nanoparticle variants.
+- [Intermetallic Compounds (IMC)](concepts/IntermetallicCompounds.md) — interfacial compounds (e.g. Cu6Sn5) formed during reflow that bond solder to substrate.
+- [Reflow Soldering](concepts/ReflowSoldering.md) — thermal process step that melts solder paste to form joints.
+- [Stencil Printing](concepts/StencilPrinting.md) — depositing solder paste onto PCB pads through a patterned stencil; process, design, and fine-pitch parameters.
+- [Solder Paste Inspection (SPI)](concepts/SolderPasteInspection.md) — automated 3D measurement of printed paste deposition vs. specification.
+- [Post-Reflow Defects](concepts/PostReflowDefects.md) — tombstoning, solder opens, solder shorts, solder balling, and Head-in-Pillow observed after reflow.
+- [Solder Joint Reliability Testing](concepts/ReliabilityTesting.md) — JEDEC/JIS thermal cycling and humidity aging protocols for evaluating solder joint durability.
+- [Solder Powder Particle Size (IPC J-STD-005 Types)](concepts/SolderPowderParticleSize.md) — full Types 1-8 classification, 5-Ball Rule, area-ratio, and pitch/application guidance.
+- [Pick-and-Place (Component Placement)](concepts/PickAndPlace.md) — automated component placement onto paste-covered lands; packaging types, alignment, and troubleshooting.
+- [Solder Paste / Flux Rheology](concepts/SolderPasteRheology.md) — shear/extensional viscosity behavior and named properties (thixotropy, slump, tack, RTP) governing printability.
+- [Solder Wetting Behavior](concepts/WettingBehavior.md) — wetting-balance methodology and its link to Head-and-Pillow and Non-Wet Open BGA defects.
+- [RoHS / WEEE Regulation](concepts/RoHS.md) — regulatory driver behind the lead-free solder transition; alloy Pb limits and e-waste disposal rules.
+- [Flux Chemistry (No-Clean vs. Water-Soluble vs. Rosin)](concepts/FluxChemistry.md) — flux families, residue/cleaning tradeoffs, solids content, ULR/semi-aqueous flux, and application suitability (corrected: J-STD-004 codes are in FluxClassification).
+- [Solder Paste Storage & Handling](concepts/StorageHandling.md) — refrigeration, conditioning, pot/stencil life, and shelf-life best practices.
+- [Solder Paste Jetting and Dispensing](concepts/SolderPasteJetting.md) — stencil-free non-contact deposition: machines, paste requirements, closed-loop SPI repair, vendor-spec conflicts.
+- [Flux Classification (IPC J-STD-004)](concepts/FluxClassification.md) — RO/RE/OR/IN + L/M/H + 0/1 designators, halide-test history, J-STD-001D limits, source conflicts.
+- [Low-Temperature Solder (Sn-Bi)](concepts/LowTemperatureSolder.md) — Sn-Bi brittleness and its alloying, nanoparticle and resin-reinforcement mitigations.
 
 ## Syntheses
+- [Key Factors in the Stencil Printing Process](syntheses/key-factors-stencil-printing.md) — what determines print quality: process parameters, stencil/aperture design, powder/rheology, squeegee mechanics, and links to downstream defects.
+- [Major Defects by Process Stage and Their Solder-Paste Root Causes](syntheses/defects-by-process-root-causes.md) — defects and root causes broken out by stencil printing, SPI, pick-and-place, and reflow, distinguishing paste-material causes from non-paste causes.
