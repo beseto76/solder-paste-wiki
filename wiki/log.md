@@ -252,3 +252,7 @@ Parse recent entries: `grep "^## \[" wiki/log.md | tail -10`
 - Deleted 7 source pages (Eurofins, GreenSoft, Topumbrella, CHEM Trust, MSDS-Europe, IntegrityNext, Keller & Heckman), concept `PFASRegulation` and entity `ECHA`; the 2026-09-19 ingest entries above for those 7 sources are historical and no longer have pages.
 - Removed PFAS references from `index.md`, `overview.md`, `FluxChemistry`, `RoHS`, `SolderPaste`, and the deep-research source page (its own PFAS section is now noted as out of scope).
 - The 7 raw files in `raw/` were left untouched (raw is immutable per CLAUDE.md).
+
+## [2026-09-27] query | Flux: removing existing oxide vs. preventing new oxide
+- Saved answer as `wiki/syntheses/flux-oxide-removal-vs-prevention.md`; added to `index.md` under Syntheses.
+- General reaction chemistry (carboxylate/halide salt formation, formic-acid reduction, N₂ reflow) is flagged in the page as not yet supported by an ingested source.
