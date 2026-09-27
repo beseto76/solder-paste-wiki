@@ -90,3 +90,4 @@ This file is maintained by the LLM. Updated on every ingest.
 ## Syntheses
 - [Key Factors in the Stencil Printing Process](syntheses/key-factors-stencil-printing.md) — what determines print quality: process parameters, stencil/aperture design, powder/rheology, squeegee mechanics, and links to downstream defects.
 - [Major Defects by Process Stage and Their Solder-Paste Root Causes](syntheses/defects-by-process-root-causes.md) — defects and root causes broken out by stencil printing, SPI, pick-and-place, and reflow, distinguishing paste-material causes from non-paste causes.
+- [Flux: Removing Existing Oxide vs. Preventing New Oxide](syntheses/flux-oxide-removal-vs-prevention.md) — whether flux strips existing oxide or blocks re-oxidation (both; removal is primary), and the activator chemistry involved.
