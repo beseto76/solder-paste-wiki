@@ -256,3 +256,22 @@ Parse recent entries: `grep "^## \[" wiki/log.md | tail -10`
 ## [2026-09-27] query | Flux: removing existing oxide vs. preventing new oxide
 - Saved answer as `wiki/syntheses/flux-oxide-removal-vs-prevention.md`; added to `index.md` under Syntheses.
 - General reaction chemistry (carboxylate/halide salt formation, formic-acid reduction, N₂ reflow) is flagged in the page as not yet supported by an ingested source.
+
+## [2026-10-03] query | BGA area ratio check: Type 3 vs. Type 4 vs. stencil change
+- Saved answer as `wiki/syntheses/bga-area-ratio-powder-type-stencil.md`; added to `index.md` under Syntheses.
+- Customer case: 0.23 mm round BGA apertures, 0.1 mm stencil -> AR 0.575 (< 0.66). Recommendation: Type 4 plus a 0.08 mm stencil or step-down (AR 0.72); nano-coating as a stopgap.
+- Volume-vs-release trade-off and the 0.4 mm pitch assumption are flagged in the page as engineering judgment, not sourced.
+
+## [2026-10-03] query | Flux activity classification: copper mirror and corrosion tests
+- Saved answer as `wiki/syntheses/flux-activity-copper-mirror-corrosion-tests.md`; added to `index.md` under Syntheses.
+- Procedure details (film thickness, 24 h / 40 °C-93% RH-10 day conditions, worst-result rule, corrosion test) are flagged in the page as general knowledge, not yet supported by an ingested source; recommends ingesting IPC-TM-650 2.3.32 / 2.6.15 and J-STD-004B.
+- Halide "0" threshold conflict (<0.05% vs 0.0%) recorded as open.
+
+## [2026-10-03] query | ROL0 vs. ROL1: decoding the J-STD-004 flux designator
+- Saved answer as `wiki/syntheses/rol0-vs-rol1-flux-designator.md`; added to `index.md` under Syntheses. Cross-linked with `flux-activity-copper-mirror-corrosion-tests`.
+- Incorporates the later correction: L0 halide threshold shown as <0.05% vs 0.0% (open conflict) rather than a flat 0.0%.
+- IEC 61249-2-21 halogen-free limits flagged in the page as general knowledge, not yet supported by an ingested source.
+
+## [2026-10-04] query | Why ORL0 doesn't mean water-washable
+- Saved answer as `wiki/syntheses/orl0-not-water-washable.md`; added to `index.md` under Syntheses. Cross-linked to `rol0-vs-rol1-flux-designator` and `flux-activity-copper-mirror-corrosion-tests`.
+- Saponifier cleaning of rosin residue and wash access under low-standoff parts flagged in the page as general knowledge, not yet supported by an ingested source.
