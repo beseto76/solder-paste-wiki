@@ -2,8 +2,8 @@
 title: "Key Factors in the Stencil Printing Process"
 type: synthesis
 tags: [stencil-printing, smt, process-parameters]
-sources: [43-thesolderpasteprintingprocess-criticalparameters-defectscenarios-specifications-andcostreduction-, e39-s05-03-timothy-o-neil-pdf, ipc-smt-paste-printing-process-ipc-610-common-smt-paste-printing-defects-and-trouble-shoots, rehology-wetting-characterizations-flux-smta-pdf]
-last_updated: 2026-08-14
+sources: [43-thesolderpasteprintingprocess-criticalparameters-defectscenarios-specifications-andcostreduction-, e39-s05-03-timothy-o-neil-pdf, ipc-smt-paste-printing-process-ipc-610-common-smt-paste-printing-defects-and-trouble-shoots, rehology-wetting-characterizations-flux-smta-pdf, solder-paste-sierra-circuits]
+last_updated: 2026-10-04
 ---
 
 # Key Factors in the Stencil Printing Process
@@ -23,7 +23,16 @@ Stencil printing is where most SMT trouble starts — industry estimates cited a
 - **Aperture orientation**: apertures parallel to the print direction (0°) outperform 45° "vector print" — sharp corners at 45° impede paste release.
 - **Aspect ratio** (aperture width ÷ stencil thickness) and **area ratio** (aperture area ÷ wall area): IPC-7525 recommends aspect ratio > 1.5 and area ratio > 0.66 for reliable release; higher ratios give more, less-variable transfer.
 - **Aperture shape**: squares deposit the most volume but are the most variable (paste sticks in corners); circles are lower-volume with similar variability; "squircles" (rounded-corner squares) combine the best of both — higher volume, lower variability, especially after long pause times.
-- **Pad definition**: NSMD (copper-defined) pads give more, more-variable volume from gasketing/pump-out at 1:1 aperture:pad ratio; SMD (mask-defined) pads give less, more-consistent volume — a real physical effect distinct from a separate SPI *measurement* artifact that also makes SMD pads read low ([[SolderPasteInspection]]).
+- **Pad definition**: how the pad's edge is formed changes how well the stencil seals around each aperture, and that changes how much paste lands ([[e39-s05-03-timothy-o-neil-pdf]]).
+  - **The two pad types.** On an **NSMD** (non-solder-mask-defined, or copper-defined) pad, the solder mask opening is larger than the copper pad, so a small ring of bare board surrounds the pad and the copper alone sets the pad's edge. On an **SMD** (solder-mask-defined) pad, the mask overlaps the edge of the copper, and the mask opening sets the pad's edge.
+  - **"1:1 aperture:pad ratio"** means the stencil opening is the same size as the pad, so the aperture's edge sits exactly over the pad's edge.
+  - **Gasketing** is how tightly the stencil's underside seals against the board around each aperture, like a gasket. A good seal keeps paste inside the aperture.
+  - **Pump-out** is paste squeezed out sideways under the stencil by squeegee pressure, where the seal is poor.
+  - **Why NSMD gives more, less consistent volume.** At 1:1 on an NSMD pad, the aperture edge falls right at the copper edge, and just beyond it is the bare-board ring, a small trench with nothing flat for the stencil to seal against. Paste can be pushed out into that trench. The escaped paste adds to the deposit, so volume goes up. How much escapes changes from print to print with squeegee pressure, board support and alignment, so volume also varies more.
+  - **Why SMD gives less, more consistent volume.** The mask surrounds the pad opening with a continuous flat surface, so the stencil seals on it all the way around. Paste stays inside the aperture, and the deposit is close to the aperture's own volume every time.
+  - **Practical fix for NSMD:** make the aperture slightly smaller than the pad ([[solder-paste-sierra-circuits]]). The stencil edge then lands on top of the copper, and the copper's own surface forms the seal ring.
+  - **Don't confuse this with SPI.** This is a real difference in how much paste is printed. It's separate from an SPI measurement error that makes SMD pads *read* low by about 0.01 mm ([[SolderPasteInspection]]). Both push SMD numbers below NSMD numbers, so separate the two when diagnosing a line's data.
+  - *The trench-and-seal geometry above is an explanation of the source's "gasketing/pump-out" finding; the source itself does not describe the mechanism in this detail.*
 - **Construction**: stencils are laser-cut, chemically-etched, or electroformed metal (brass, stainless steel, nickel), typically 4-12 mils thick, sometimes "stepped down" thinner locally for fine-pitch devices.
 
 ## 3. Solder powder / material selection
