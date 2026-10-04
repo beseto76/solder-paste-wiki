@@ -280,3 +280,9 @@ Parse recent entries: `grep "^## \[" wiki/log.md | tail -10`
 - Expanded the "Pad definition" bullet in `wiki/syntheses/key-factors-stencil-printing.md` into plain-language sub-points: NSMD/SMD definitions, 1:1 aperture:pad ratio, gasketing, pump-out, why each pad type gives the volume it does, the smaller-aperture fix, and the separate SPI artifact.
 - The trench-and-seal geometry is flagged in the page as an explanation of the O'Neil finding, not stated in that source.
 - Applied the same clarification (shorter form) to `wiki/concepts/StencilPrinting.md`, linking to the synthesis for the full version; added Sierra Circuits to the synthesis's sources list.
+
+## [2026-10-04] query | Clarify paste rheology line (non-Newtonian, low/high shear) in key-factors-stencil-printing
+- Expanded the "Paste rheology" bullet in `wiki/syntheses/key-factors-stencil-printing.md` into plain language: viscosity, shear and shear rate (with sourced process shear-rate ranges), Newtonian vs. non-Newtonian, thixotropic index, the low-shear stringing/bridging window with the 10 vs. 1 mm/s release-speed result, and why parallel-plate rheometers under-read at high shear.
+- Added `solder-paste-wikipedia` and the precision-jetting source to the page's sources. Toothpaste analogy and rheometer mechanics flagged as general explanation.
+- Contradiction found: `defects-by-process-root-causes` attributed stringing to excessive *high*-shear-rate viscosity, while the SMTA source and `SolderPasteRheology` attribute it to too-high *low*-shear viscosity. **Resolved** in favour of the source: corrected the Stringing row in `defects-by-process-root-causes` (with a dated correction note).
+- Applied the same plain-language treatment to `wiki/concepts/SolderPasteRheology.md` (new "Plain-language basics" section; expanded low-shear window, high-shear measurement, and break-time bullets).
