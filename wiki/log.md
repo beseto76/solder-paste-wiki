@@ -275,3 +275,8 @@ Parse recent entries: `grep "^## \[" wiki/log.md | tail -10`
 ## [2026-10-04] query | Why ORL0 doesn't mean water-washable
 - Saved answer as `wiki/syntheses/orl0-not-water-washable.md`; added to `index.md` under Syntheses. Cross-linked to `rol0-vs-rol1-flux-designator` and `flux-activity-copper-mirror-corrosion-tests`.
 - Saponifier cleaning of rosin residue and wash access under low-standoff parts flagged in the page as general knowledge, not yet supported by an ingested source.
+
+## [2026-10-04] query | Clarify NSMD vs. SMD pad-definition line in key-factors-stencil-printing
+- Expanded the "Pad definition" bullet in `wiki/syntheses/key-factors-stencil-printing.md` into plain-language sub-points: NSMD/SMD definitions, 1:1 aperture:pad ratio, gasketing, pump-out, why each pad type gives the volume it does, the smaller-aperture fix, and the separate SPI artifact.
+- The trench-and-seal geometry is flagged in the page as an explanation of the O'Neil finding, not stated in that source.
+- Applied the same clarification (shorter form) to `wiki/concepts/StencilPrinting.md`, linking to the synthesis for the full version; added Sierra Circuits to the synthesis's sources list.

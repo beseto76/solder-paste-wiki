@@ -3,7 +3,7 @@ title: "Stencil Printing"
 type: concept
 tags: [smt, stencil-printing, process-parameters]
 sources: [43-thesolderpasteprintingprocess-criticalparameters-defectscenarios-specifications-andcostreduction-, e39-s05-03-timothy-o-neil-pdf, ipc-smt-paste-printing-process-ipc-610-common-smt-paste-printing-defects-and-trouble-shoots, rehology-wetting-characterizations-flux-smta-pdf, solder-paste-working-with-fine-pitch-components-and-their-application-aivon-pcb, optimizing-type-7-solder-paste-formulation-and-compatibility-with-assembly-technology-for-sub-75um-s, solder-paste-type-3-vs-type-4-vs-type-5, solder-paste-sierra-circuits]
-last_updated: 2026-09-19
+last_updated: 2026-10-04
 ---
 
 # Stencil Printing
@@ -18,7 +18,13 @@ The SMT assembly process step in which solder paste is deposited onto PCB bondin
 - First-run effect: the first ~2 boards printed after loading fresh paste show lower/irregular deposition due to air blisters in the paste — test prints are recommended before mass production.
 
 - **Aperture shape**: squares deposit the most volume but the most variability (paste sticks in corners); circles deposit less volume with similar variability; "squircles" (rounded-corner squares) combine higher volume than either with lower variability, especially after long print-pause times ([[e39-s05-03-timothy-o-neil-pdf]]).
-- **NSMD vs. SMD pad definition**: copper-defined (NSMD) pads give higher, more variable volume from gasketing/pump-out at 1:1 aperture:pad ratio; solder-mask-defined (SMD) pads improve gasketing and give lower, more consistent volume — a genuine physical effect independent of the SPI measurement artifact noted in [[SolderPasteInspection]].
+- **NSMD vs. SMD pad definition** ([[e39-s05-03-timothy-o-neil-pdf]]):
+  - On an **NSMD** (copper-defined) pad, the mask opening is larger than the copper, leaving a ring of bare board around the pad. On an **SMD** (mask-defined) pad, the mask overlaps the copper edge.
+  - With the aperture the same size as the pad (**1:1**), the stencil has nothing flat to seal against at an NSMD pad's edge. Paste is pushed out under the stencil into the bare-board ring (**pump-out**), because the seal (**gasketing**) is poor. NSMD pads therefore get **more paste, and the amount varies more** from print to print.
+  - On an SMD pad, the stencil seals on the surrounding mask, so paste stays in the aperture: **less paste, more consistent**.
+  - A common fix for NSMD is an aperture slightly smaller than the pad, so the stencil seals on the copper ([[solder-paste-sierra-circuits]]).
+  - This is a real printing difference, separate from the SPI measurement error that makes SMD pads *read* low ([[SolderPasteInspection]]).
+  - The seal-and-trench mechanism is an explanation of the source's "gasketing/pump-out" finding; full plain-language version in [[key-factors-stencil-printing]].
 - **Powder mesh size**: see [[SolderPowderParticleSize]] — finer powder (T4→T5) gives a modest transfer-efficiency/consistency benefit at low area ratios, but the gain is marginal in production and comes with cost/supply-chain tradeoffs.
 
 - **Equipment mechanics**: stencils are thin metal (brass, stainless steel, nickel) sheets with laser-cut, chemically-etched, or electroformed apertures, glued to a mesh and stretched onto a frame; thickness (typ. 4-12 mils) sets deposited solder volume and can be "stepped down" (etched thinner) locally for fine-pitch devices. Squeegee blades (polyurethane, polypropylene, stainless steel, or composite) press paste through apertures; too-soft a blade causes "scooping" — it flexes into the aperture and pulls paste back out instead of leveling it ([[ipc-smt-paste-printing-process-ipc-610-common-smt-paste-printing-defects-and-trouble-shoots]]).
