@@ -286,3 +286,11 @@ Parse recent entries: `grep "^## \[" wiki/log.md | tail -10`
 - Added `solder-paste-wikipedia` and the precision-jetting source to the page's sources. Toothpaste analogy and rheometer mechanics flagged as general explanation.
 - Contradiction found: `defects-by-process-root-causes` attributed stringing to excessive *high*-shear-rate viscosity, while the SMTA source and `SolderPasteRheology` attribute it to too-high *low*-shear viscosity. **Resolved** in favour of the source: corrected the Stringing row in `defects-by-process-root-causes` (with a dated correction note).
 - Applied the same plain-language treatment to `wiki/concepts/SolderPasteRheology.md` (new "Plain-language basics" section; expanded low-shear window, high-shear measurement, and break-time bullets).
+
+## [2026-10-05] query | Field-case lessons: 0201 tombstoning, cold-paste condensation, ROL1 vs. RoHS
+- Saved three syntheses from a Socratic training session: `wiki/syntheses/0201-tombstoning-diagnosis.md`, `wiki/syntheses/cold-paste-condensation-solder-balling.md`, `wiki/syntheses/rol1-halides-vs-rohs.md`; added all three to `index.md`. Cross-linked from `PostReflowDefects`, `StorageHandling`, `RoHS` and `FluxChemistry`.
+- **Contradiction resolved:** `RoHS` and `FluxChemistry` said halogen-free (ROL0) flux "aligns with RoHS." RoHS does not restrict flux halides; corrected both with dated notes.
+- **Contradiction noted:** `PostReflowDefects` attributes tombstoning to pad volume difference, while the Huang et al. production study found tombstoning poorly explained by volume. The tombstoning synthesis treats volume imbalance and heating imbalance as separate inputs.
+- **Session figure corrected:** the session answer cited 4–8 h paste warm-up; ingested sources give 2–6 h (container-size dependent). The synthesis uses the sourced range.
+- Flagged as general knowledge, not yet sourced: the full RoHS ten-substance list, IEC 61249-2-21 limits, steam-spatter and activator-budget mechanisms, lifted-end predictions for copper/oven patterns, and the ~5,000-placements-per-leg estimate.
+- Also published the lessons as a slide deck (claude.ai artifact "Solder Paste Field Cases").

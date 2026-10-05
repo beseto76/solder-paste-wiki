@@ -19,7 +19,7 @@ Solder flux is the oxide-removing, wetting-enabling component of solder paste (i
 - **No-clean**: uses synthetic resins (e.g. hydrogenated rosin) and thixotropic agents (e.g. castor-oil derivatives); mild but efficient activity; leaves only ~1/10th the residue of water-soluble flux, mostly inert, requiring no cleaning step — the mainstream global default (cited at 75% of the 2023 solder-paste market), especially in consumer electronics, 5G/AI high-density packaging, and flexible PCBs. Halogen-free no-clean flux (ROL0 per J-STD-004B) shows <0.05% trace chloride in reflowed residue with no added halides. Requires very clean pads and high print accuracy — residual particles risk reliability issues, especially on sub-0.3 mm micro pads.
 - **High-reliability use cases retaining water-soluble flux**: medical implantables, aerospace, automotive engine-control modules, semiconductor flip-chip packaging (residue control <1 ppm), and new-energy-vehicle power modules (ionic-contamination-sensitive, high-voltage). In the US specifically, water-soluble paste remains relatively common compared to most other countries, per [[solder-paste-wikipedia]].
 - **Cost comparison**: water-soluble runs 10–20% more per unit than no-clean, plus cleaning-line capital/operating cost; no-clean is 10–20% cheaper per unit and can improve automated-line yield 3–5% by eliminating the cleaning step (cited example: ~RMB 200,000/year saved on a 100,000-board/month line).
-- **RoHS alignment**: no-clean's halogen-free residue profile aligns with RoHS environmental goals — see [[RoHS]].
+- **RoHS and halides** (corrected 2026-10-05): this line previously said no-clean's halogen-free residue "aligns with RoHS." RoHS does not restrict flux halides; halogen-free is a separate customer or eco-label requirement. See [[rol1-halides-vs-rohs]] and [[RoHS]].
 
 ## Additional detail (added 2026-09-19)
 - **Solids content**: low-solids/no-clean 2–8% (JLCPCB: 2–5%); reduced-solids rosin 15–20% and full-solids rosin 35–45% (JLCPCB: rosin 15–25%); water-soluble 11–35% ([[choosing-the-correct-flux-types-and-their-advantages-disadvantages]], [[how-to-choose-the-best-flux-for-soldering-electronics-jlcpcb]]). Flux is only ~10–12% of paste by weight per the unverified deep-research report, but sets print, tack, wetting and reliability behavior.
@@ -35,7 +35,7 @@ Solder flux is the oxide-removing, wetting-enabling component of solder paste (i
 - [[FluxClassification]] — the J-STD-004 designator system.
 - [[SolderPaste]] — flux chemistry is a core formulation axis alongside alloy composition and powder particle size.
 - [[SolderPasteRheology]] — no-clean paste's thixotropic-agent additives (castor-oil derivatives) tie into the paste's shear-thinning printing behavior already characterized from the rheology/wetting source.
-- [[RoHS]] — no-clean's halogen-free ROL0 classification as a RoHS-compliance pathway.
+- [[RoHS]] — the regulation's restricted substances; flux halides are not among them ([[rol1-halides-vs-rohs]]).
 - [[IPC]] — J-STD-004/004B is the governing standard for this classification.
 
 ## Sources

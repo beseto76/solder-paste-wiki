@@ -31,6 +31,8 @@ Defects observed (typically via automatic optical inspection, AOI) after the ref
 - [[PickAndPlace]] — an alternative upstream root cause (placement misalignment/lead defects) for defects observed post-reflow.
 - [[WettingBehavior]] — explains the mechanism behind BGA-specific HnP and NWO defects.
 - [[SolderPowderParticleSize]] — fine-pitch particle-type selection as a lever for reducing bridging risk.
+- [[0201-tombstoning-diagnosis]] — tombstoning as volume imbalance *and* heating imbalance (copper, oven orientation); signed pad-to-pad SPI metric; untangling a confounded paste/powder/stencil change.
+- [[cold-paste-condensation-solder-balling]] — random solder balling and graping from opening refrigerated paste cold; why Type 4 is worse.
 
 ## Sources
 - [[43-thesolderpasteprintingprocess-criticalparameters-defectscenarios-specifications-andcostreduction-]] — empirical correlation study between SPI-measured deposition and tombstoning/opens/shorts across ~23,000 PCBs.
