@@ -27,6 +27,7 @@ The lifecycle practices governing solder paste from receipt through use — refr
 - [[SolderPasteRheology]] — viscosity increase with paste age/storage temperature (already characterized quantitatively from the Intel rheology study) is the underlying mechanism behind shelf-life and pot-life limits.
 - [[IndiumCorporation]] — primary source entity for the conditioning/pot-life guidance here.
 - [[SolderPowderParticleSize]] — finer powder types (Type 4/5) carry tighter storage/environmental requirements due to greater oxidation susceptibility.
+- [[cold-paste-condensation-solder-balling]] — case: a cold jar opened and stirred, the resulting balling/graping, and how to answer a supervisor who wants to warm jars on the oven.
 
 ## Sources
 - [[solder-paste-storage-handling-best-practices-indium-corporation]] — receiving, refrigeration, conditioning, pot-life, and partial-container reuse guidance.
