@@ -1,0 +1,48 @@
+<section id="a-geometry" style="background:#F5F2EB;color:#1B2631;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:40px">
+<h2 style="font-family:'Space Grotesk', Arial, sans-serif;font-size:70px;font-weight:700;line-height:1.1;color:#1B2631">Where the stencil can't seal</h2>
+<div style="display:flex;gap:32px">
+<div style="flex:1;display:flex;flex-direction:column;gap:16px">
+<h3 style="font-family:'Space Grotesk', Arial, sans-serif;font-size:50px;font-weight:700;line-height:1.15;color:#1B2631">NSMD pad, 1:1 aperture</h3>
+<svg aria-label="Cross-section of an NSMD pad: solder mask pulled back from the copper leaves an open ring; paste pumps out sideways into it under the stencil" width="760" height="240" viewBox="0 110 760 240" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="250" width="760" height="100" fill="#8FA58A"/>
+<rect x="0" y="228" width="240" height="22" fill="#2F5D50"/>
+<rect x="520" y="228" width="240" height="22" fill="#2F5D50"/>
+<rect x="280" y="220" width="200" height="30" fill="#C27A3E"/>
+<rect x="280" y="140" width="200" height="80" fill="#4A525C"/>
+<rect x="480" y="220" width="40" height="30" fill="#4A525C"/>
+<rect x="240" y="220" width="40" height="30" fill="#4A525C"/>
+<rect x="520" y="220" width="56" height="8" fill="#4A525C"/>
+<rect x="184" y="220" width="56" height="8" fill="#4A525C"/>
+<rect x="0" y="140" width="280" height="80" fill="#8D99A6"/>
+<rect x="480" y="140" width="280" height="80" fill="#8D99A6"/>
+<circle cx="500" cy="236" r="44" fill="none" stroke="#A3540F" stroke-width="4" stroke-dasharray="10 8"/>
+<circle cx="260" cy="236" r="44" fill="none" stroke="#A3540F" stroke-width="4" stroke-dasharray="10 8"/>
+</svg>
+<p style="font-size:30px;line-height:1.4;color:#3E4C59">Mask pulled back. The stencil edge sits over an open ring, so paste pumps out (circled).</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:16px">
+<h3 style="font-family:'Space Grotesk', Arial, sans-serif;font-size:50px;font-weight:700;line-height:1.15;color:#1B2631">SMD pad</h3>
+<svg aria-label="Cross-section of an SMD pad: solder mask overlaps the copper edge, the stencil rests on flat mask and seals around the aperture" width="760" height="240" viewBox="0 110 760 240" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="250" width="760" height="100" fill="#8FA58A"/>
+<rect x="240" y="220" width="280" height="30" fill="#C27A3E"/>
+<rect x="0" y="200" width="280" height="50" fill="#2F5D50"/>
+<rect x="480" y="200" width="280" height="50" fill="#2F5D50"/>
+<rect x="280" y="120" width="200" height="100" fill="#4A525C"/>
+<rect x="0" y="120" width="280" height="80" fill="#8D99A6"/>
+<rect x="480" y="120" width="280" height="80" fill="#8D99A6"/>
+</svg>
+<p style="font-size:30px;line-height:1.4;color:#3E4C59">Mask overlaps the copper. The stencil seals on flat mask, so the aperture sets the volume.</p>
+</div>
+</div>
+<div style="display:flex;gap:36px;align-items:center">
+<div style="display:flex;gap:12px;align-items:center"><div style="width:36px;height:36px;background:#8D99A6"></div><p style="font-size:30px;color:#3E4C59">Stencil</p></div>
+<div style="display:flex;gap:12px;align-items:center"><div style="width:36px;height:36px;background:#4A525C"></div><p style="font-size:30px;color:#3E4C59">Paste</p></div>
+<div style="display:flex;gap:12px;align-items:center"><div style="width:36px;height:36px;background:#C27A3E"></div><p style="font-size:30px;color:#3E4C59">Copper</p></div>
+<div style="display:flex;gap:12px;align-items:center"><div style="width:36px;height:36px;background:#2F5D50"></div><p style="font-size:30px;color:#3E4C59">Solder mask</p></div>
+<div style="display:flex;gap:12px;align-items:center"><div style="width:36px;height:36px;background:#8FA58A"></div><p style="font-size:30px;color:#3E4C59">Laminate</p></div>
+</div>
+<p style="position:absolute;left:128px;bottom:64px;width:1040px;font-size:30px;color:#5A6570">Case A · Pad gasketing · 04</p>
+<div style="position:absolute;right:128px;bottom:52px;width:560px;display:flex;gap:16px;align-items:center;justify-content:end"><img src="/_blob/2e8da12f471c839319d9707be93a62a7" alt="Jimmy Kim" style="width:60px;height:60px;object-fit:cover;border-radius:50%;border:2px solid #A3540F"><p style="font-size:24px;white-space:nowrap;color:#5A6570">Jimmy Kim · Head of Sales, HET Korea</p></div>
+<aside>Step 1, geometry. NSMD (non-solder-mask-defined, or copper-defined): the mask opening is larger than the copper, typically pulled back about 50 to 75 microns per side, leaving a ring of bare laminate. SMD (solder-mask-defined): the mask overlaps the copper edge, so the mask opening sets the pad size.
+Step 2, what the stencil sits on. With a 1:1 aperture on NSMD, the stencil edge is over the copper edge, and just outside it is the clearance ring: nothing underneath to seal against. On SMD the stencil rests on continuous flat mask. Drawing is schematic, not to scale.</aside>
+</section>
