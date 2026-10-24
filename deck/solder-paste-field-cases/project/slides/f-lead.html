@@ -1,0 +1,27 @@
+<section id="f-lead" style="background:#F5F2EB;color:#1B2631;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:32px">
+<h2 style="font-family:'Space Grotesk', Arial, sans-serif;font-size:70px;font-weight:700;line-height:1.1;color:#1B2631">Legacy tin-lead connectors</h2>
+<div style="display:flex;gap:56px;align-items:center">
+<p style="font-family:'Space Grotesk', Arial, sans-serif;font-size:102px;font-weight:700;line-height:1.1;color:#A3540F;white-space:nowrap">95 °C</p>
+<p style="font-size:38px;line-height:1.4;color:#3E4C59">Sn + Pb + Bi: a ternary eutectic. The same temperature as the CPU hot spot.</p>
+</div>
+<div style="display:flex;gap:16px">
+<div style="flex:1;display:flex;flex-direction:column;gap:12px;background:#FFFDF8;padding:32px;border:1px solid #DED8CB;border-radius:16px">
+<p style="font-size:30px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#A3540F">Dissolve</p>
+<p style="font-size:38px;line-height:1.4;color:#3E4C59">SnPb plating mixes into the bismuth joint.</p>
+</div>
+<div style="display:flex;align-items:center"><x-shape kind="arrow-right" style="width:48px;height:28px;background:#A3540F"></x-shape></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px;background:#FFFDF8;padding:32px;border:1px solid #DED8CB;border-radius:16px">
+<p style="font-size:30px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#A3540F">Segregate</p>
+<p style="font-size:38px;line-height:1.4;color:#3E4C59">The last liquid freezes at grain boundaries.</p>
+</div>
+<div style="display:flex;align-items:center"><x-shape kind="arrow-right" style="width:48px;height:28px;background:#A3540F"></x-shape></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px;background:#FFFDF8;padding:32px;border:1px solid #DED8CB;border-radius:16px">
+<p style="font-size:30px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#A3540F">Soften</p>
+<p style="font-size:38px;line-height:1.4;color:#3E4C59">Boundaries weaken near 96 °C, under connector loads.</p>
+</div>
+</div>
+<p style="font-size:34px;line-height:1.4;color:#1B2631;background:#F3E3D0;padding:20px 28px;border-radius:12px">Audit the BOM and board finish. Convert, or solder those parts with SAC separately.</p>
+<p style="position:absolute;left:128px;bottom:64px;width:1040px;font-size:30px;color:#5A6570">Case F · SnBi on a laptop board · 38 · Source: NIST, via JLCPCB</p>
+<div style="position:absolute;right:128px;bottom:52px;width:560px;display:flex;gap:16px;align-items:center;justify-content:end"><img src="/_blob/2e8da12f471c839319d9707be93a62a7" alt="Jimmy Kim" style="width:60px;height:60px;object-fit:cover;border-radius:50%;border:2px solid #A3540F"><p style="font-size:24px;white-space:nowrap;color:#5A6570">Jimmy Kim · Head of Sales, HET Korea</p></div>
+<aside>The OEM still buys some legacy connectors with tin-lead plated terminations. In a SAC joint that's harmless. With a bismuth paste, every joint already has the Bi and Sn; the plating brings the lead. NIST measured the Sn-Bi-Pb ternary eutectic at 95.3 plus or minus 0.5 degrees C, and MBO lists Sn18Pb32Bi50 at 98 degrees. A plating layer is a small share of the joint, but the last liquid to freeze is the lowest-melting composition and collects at grain boundaries and the termination interface. The bulk still melts near 139 degrees while the boundaries holding it together give way near 96. That segregation mechanism is general metallurgy, not from our sources. Connectors add mating and cable loads. Actions: audit the BOM and the board finish, since leaded HASL is a lead source too; convert those parts to lead-free terminations, or keep them off the SnBi paste, for example in a separate SAC soldering step; dedicate stencils, squeegees, rework tips, wire and wick to SnBi. The RoHS question about SnPb terminations goes to their compliance team.</aside>
+</section>
