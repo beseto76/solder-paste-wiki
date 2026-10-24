@@ -352,3 +352,8 @@ Parse recent entries: `grep "^## \[" wiki/log.md | tail -10`
 ## [2026-10-24] graph | Knowledge graph rebuilt
 - 87 nodes, 582 EXTRACTED edges (802 before dedup); inference pass skipped (--no-infer, litellm not installed).
 - First run without the `PYTHONUTF8=1` workaround: `build_graph.py` now writes `graph.json` as UTF-8 explicitly.
+
+## [2026-10-24] query | Laptop SnBi case: four follow-up questions
+- Added section 4 to `wiki/syntheses/snbi-laptop-not-drop-in.md`: (a) non-collapsing SAC ball → head-in-pillow/NWO and the paste-volume floor and ceiling; (b) CPU hot spot at 95 °C = 0.89 homologous → creep, Bi coarsening, creep-fatigue; (c) indium has a window (~1.5%), not "more is better"; (d) SnPb terminations + Bi → ~95 °C ternary eutectic.
+- **Correction:** the page said drop and flex were "the real risks, not power cycling." Revised: cycling is covered by iNEMI data, but sustained high-temperature dwell (creep) near the CPU is a separate, untested risk. Recommendations now include a long hot-dwell qualification.
+- Flagged as unsourced: homologous-temperature figures (calculated), creep onset ~0.5 Tm, heatsink clamp load, grain-boundary segregation of the ternary, corner overprint/step-stencil advice. New gaps: no SnBi creep data; no In melting-point-depression figure.

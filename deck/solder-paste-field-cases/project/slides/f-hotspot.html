@@ -1,0 +1,31 @@
+<section id="f-hotspot" style="background:#F5F2EB;color:#1B2631;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:32px">
+<h2 style="font-family:'Space Grotesk', Arial, sans-serif;font-size:70px;font-weight:700;line-height:1.1;color:#1B2631">At 95 °C, SnBi is close to melting</h2>
+<div style="display:flex;gap:32px">
+<div style="flex:1;display:flex;flex-direction:column;gap:8px;background:#16222E;padding:32px 40px;border-radius:16px">
+<p style="font-size:30px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#E8964A">SnBi · melts 139 °C</p>
+<p style="font-family:'Space Grotesk', Arial, sans-serif;font-size:102px;font-weight:700;line-height:1.1;color:#F2EEE6">0.89</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:8px;background:#FFFDF8;padding:32px 40px;border:1px solid #DED8CB;border-radius:16px">
+<p style="font-size:30px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#A3540F">SnPb · melts 183 °C</p>
+<p style="font-family:'Space Grotesk', Arial, sans-serif;font-size:102px;font-weight:700;line-height:1.1;color:#1B2631">0.81</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:8px;background:#FFFDF8;padding:32px 40px;border:1px solid #DED8CB;border-radius:16px">
+<p style="font-size:30px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#A3540F">SAC305 · melts 217 °C</p>
+<p style="font-family:'Space Grotesk', Arial, sans-serif;font-size:102px;font-weight:700;line-height:1.1;color:#1B2631">0.75</p>
+</div>
+</div>
+<p style="font-size:30px;line-height:1.4;color:#5A6570">Service temperature ÷ melting point, both in kelvin (K = °C + 273.15).</p>
+<div style="display:flex;gap:32px">
+<div style="flex:1;display:flex;flex-direction:column;gap:12px;background:#FFFDF8;padding:32px 40px;border:1px solid #DED8CB;border-radius:16px">
+<h3 style="font-family:'Space Grotesk', Arial, sans-serif;font-size:38px;font-weight:700;line-height:1.2;color:#1B2631">Creep</h3>
+<p style="font-size:34px;line-height:1.4;color:#3E4C59">Slow, permanent deformation under steady load, like a heatsink clamp.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px;background:#FFFDF8;padding:32px 40px;border:1px solid #DED8CB;border-radius:16px">
+<h3 style="font-family:'Space Grotesk', Arial, sans-serif;font-size:38px;font-weight:700;line-height:1.2;color:#1B2631">Coarsening</h3>
+<p style="font-size:34px;line-height:1.4;color:#3E4C59">Bi grows with time at heat; coarse Bi gives cracks an easy path.</p>
+</div>
+</div>
+<p style="position:absolute;left:128px;bottom:64px;width:1040px;font-size:30px;color:#5A6570">Case F · SnBi on a laptop board · 33</p>
+<div style="position:absolute;right:128px;bottom:52px;width:560px;display:flex;gap:16px;align-items:center;justify-content:end"><img src="/_blob/2e8da12f471c839319d9707be93a62a7" alt="Jimmy Kim" style="width:60px;height:60px;object-fit:cover;border-radius:50%;border:2px solid #A3540F"><p style="font-size:24px;white-space:nowrap;color:#5A6570">Jimmy Kim · Head of Sales, HET Korea</p></div>
+<aside>Say the board near the CPU runs at about 95 degrees C in service. In kelvin that is 368 K. SnBi melts at 412 K, so 368 over 412 is about 0.89. SnPb eutectic is 0.81 and SAC305 0.75. Dividing in Celsius, 95 over 139 is 0.68, which badly understates it. These ratios are calculated here, not sourced. iNEMI treats this homologous temperature as the key variable: it added a minus 15 to 85 degree profile because 100 degrees C is close to LTS melting onset, and plans tests above 0.95. The mechanism is separate from drop brittleness: creep, which becomes significant above roughly 0.5 of melting, a general metallurgy rule of thumb. The steady loads are CTE mismatch while hot and the heatsink clamping force (general knowledge). Bi also coarsens and the intermetallic grows faster with temperature (Liu et al.; Intel), and power cycling on top gives creep-fatigue. Our references have no SnBi creep data, so qualify a long high-temperature dwell, ideally under heatsink load, not just standard cycling.</aside>
+</section>
