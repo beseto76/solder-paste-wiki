@@ -36,6 +36,7 @@ Defects observed (typically via automatic optical inspection, AOI) after the ref
 - [[0201-tombstoning-diagnosis]] — tombstoning as volume imbalance *and* heating imbalance (copper, oven orientation); signed pad-to-pad SPI metric; untangling a confounded paste/powder/stencil change.
 - [[cold-paste-condensation-solder-balling]] — random solder balling and graping from opening refrigerated paste cold; why Type 4 is worse.
 - [[HybridSolderJoints]] — hot tearing in hybrid SAC/Sn-Bi BGA joints.
+- [[qfp-bridging-shift-drift]] — fine-pitch bridging that worsens over a shift: clean SPI points to working-life slump, not printing.
 
 ## Sources
 - [[43-thesolderpasteprintingprocess-criticalparameters-defectscenarios-specifications-andcostreduction-]] — empirical correlation study between SPI-measured deposition and tombstoning/opens/shorts across ~23,000 PCBs.

@@ -46,3 +46,4 @@ The warpage benefit is real: reflow at 160–180 °C cut component warpage by 30
 
 ## Connections
 - [[LowTemperatureSolder]], [[HybridSolderJoints]], [[ReliabilityTesting]], [[ReflowSoldering]], [[PostReflowDefects]].
+- [[qfp-bridging-shift-drift]], [[0201-tombstoning-diagnosis]] — other field cases.

@@ -339,3 +339,8 @@ Parse recent entries: `grep "^## \[" wiki/log.md | tail -10`
 - Saved `wiki/syntheses/snbi-laptop-not-drop-in.md` from the Socratic field-case session, now cited to the 2026-10-24 low-temperature solder batch. Added to `index.md`; cross-linked from `LowTemperatureSolder` and `HybridSolderJoints`.
 - **Session answer corrected:** the original answer listed long-term power cycling as a main laptop risk. Per iNEMI, enhanced LTS alloys match SAC305 in thermal cycling; the synthesis names drop and flex as the real risks.
 - Flagged as unsourced in the page: the 0.87 vs. 0.73 homologous-temperature figures (calculated) and the board-flex argument (no Sn-Bi bend-test source yet).
+
+## [2026-10-24] query | Diagnosing 0.5 mm QFP bridging that worsens over the shift
+- Saved `wiki/syntheses/qfp-bridging-shift-drift.md` from the Socratic field-case session (six questions: first questions, slump diagnosis, 28 °C room, push-back, lab comparison, line actions). Added to `index.md`; cross-linked from `PostReflowDefects` and the laptop SnBi synthesis.
+- **Session answer refined:** the first-round questions proposed under-stencil smear as a candidate; the clean-SPI result eliminates it, and the synthesis says so.
+- Flagged as general knowledge, not yet sourced: cold vs. hot slump, thixotropic breakdown under continuous working, standard slump-test conditions, and the 2–3 h replenishment interval.
