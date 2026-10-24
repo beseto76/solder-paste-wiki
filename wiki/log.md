@@ -344,3 +344,11 @@ Parse recent entries: `grep "^## \[" wiki/log.md | tail -10`
 - Saved `wiki/syntheses/qfp-bridging-shift-drift.md` from the Socratic field-case session (six questions: first questions, slump diagnosis, 28 °C room, push-back, lab comparison, line actions). Added to `index.md`; cross-linked from `PostReflowDefects` and the laptop SnBi synthesis.
 - **Session answer refined:** the first-round questions proposed under-stencil smear as a candidate; the clean-SPI result eliminates it, and the synthesis says so.
 - Flagged as general knowledge, not yet sourced: cold vs. hot slump, thixotropic breakdown under continuous working, standard slump-test conditions, and the 2–3 h replenishment interval.
+
+## [2026-10-24] graph | Knowledge graph rebuilt
+
+87 nodes, 582 edges (582 extracted, 0 inferred).
+
+## [2026-10-24] graph | Knowledge graph rebuilt
+- 87 nodes, 582 EXTRACTED edges (802 before dedup); inference pass skipped (--no-infer, litellm not installed).
+- First run without the `PYTHONUTF8=1` workaround: `build_graph.py` now writes `graph.json` as UTF-8 explicitly.
