@@ -56,6 +56,13 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Improvement of Sn-Bi Low-Temperature Solder Paste by Adding Ag and In (Fitech)](sources/improvement-of-sn-bi-low-temperature-solder-paste-by-adding-ag-and-in.md) — Ag/In alloying summary: 66.2 MPa baseline, In >1.5% hurts.
 - [Low Melting Temperature Sn-Bi Solder: Alloying and Nanoparticle Addition (Kang et al., 2021)](sources/low-melting-temperature-sn-bi-solder-effect-of-alloying-and-nanoparticle-addition-on-the-microstruct.md) — review; only the abstract was captured in the raw file.
 
+### Sources added 2026-10-24 — low-temperature solder reliability (drop, hybrid joints, mixing)
+- [Sn-Bi Low-Temperature Homogeneous Solder Joint Microstructure, Reliability and Failure Mechanism (Intel)](sources/sn-bi-low-temperature-homogeneous-solder-joint-microstructure-reliability-and-failure-mechanism.md) — hybrid vs. homogeneous LTS BGA joints: 0.5 paste:ball ratio, hot tearing, drop ranking all-SAC > homogeneous LTS > hybrid.
+- [Drop/Shock Behavior of Low Temperature Solder BGA (Auburn / Universal Instruments)](sources/drop-shock-behavior-of-low-temperature-solder-bga.md) — LTS drop life 33–80% lower right after reflow than after aging; summary page only.
+- [Properties of Mixing SAC Solder Alloys with Bismuth-Containing Solder Alloys (RIT, SMTA Journal)](sources/properties-of-mixing-sac-solder-alloys-with-bismuth-containing-solder-alloys-for-a-low-reflow-temperature-process.md) — Bi mixing into SAC305 balls set by peak (~35/55/85% at 180/195/205 °C), not time above melting.
+- [Thermal Cycling Profile Effect on Hybrid, Homogeneous and Resin-Reinforced LTS Joints (iNEMI LTSPR)](sources/the-effect-of-thermal-cycling-profile-on-thermal-fatigue-performance-hybrid-homogeneous-resin-reinforced-lts-inemi.md) — enhanced LTS legs match or beat SAC305 in TC; laptops the first LTS application.
+- [Low-Temperature Solder Paste: A Practical Sn-Bi Guide (JLCPCB)](sources/low-temperature-solder-paste-a-practical-sn-bi-guide-jlcpcb.md) — vendor guide: Sn-Bi-Pb ternary eutectic 95.3 °C (NIST), avoid drop-critical products.
+
 ### Sources added 2026-09-19 — unverified synthesis
 - [Advanced Solder Paste Technology: Deep-Research Report](sources/deep-research-report-advanced-solder-paste-technology-powder-metallurgy-chemical-classification-rheo.md) — uncited AI-style synthesis; several claims conflict with primary sources.
 
@@ -67,6 +74,8 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Essemtec](entities/Essemtec.md) — Swiss pick-and-place/jetting maker; all-in-one placement + solder-paste jetting platform.
 - [Mycronic](entities/Mycronic.md) — Swedish maker of MY500/MY700 jet printers and PI-series 3D SPI.
 - [AIM Solder](entities/AIMSolder.md) — solder/flux maker; J8 jetting paste and practical powder/flux/handling guidance.
+- [iNEMI](entities/iNEMI.md) — industry consortium; BiSn Low Temperature Soldering Process and Reliability (LTSPR) project.
+- [Intel Corporation](entities/Intel.md) — source of BGA wetting/rheology and low-temperature solder (hybrid vs. homogeneous joint) research.
 
 ## Concepts
 - [Solder Paste](concepts/SolderPaste.md) — suspension of solder metal in flux, printed/deposited and reflowed to form joints; conventional SMT and specialized nanoparticle variants.
@@ -85,7 +94,8 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Solder Paste Storage & Handling](concepts/StorageHandling.md) — refrigeration, conditioning, pot/stencil life, and shelf-life best practices.
 - [Solder Paste Jetting and Dispensing](concepts/SolderPasteJetting.md) — stencil-free non-contact deposition: machines, paste requirements, closed-loop SPI repair, vendor-spec conflicts.
 - [Flux Classification (IPC J-STD-004)](concepts/FluxClassification.md) — RO/RE/OR/IN + L/M/H + 0/1 designators, halide-test history, J-STD-001D limits, source conflicts.
-- [Low-Temperature Solder (Sn-Bi)](concepts/LowTemperatureSolder.md) — Sn-Bi brittleness and its alloying, nanoparticle and resin-reinforcement mitigations.
+- [Low-Temperature Solder (Sn-Bi)](concepts/LowTemperatureSolder.md) — Sn-Bi brittleness, drop vs. thermal-cycling performance, Pb-contamination hazard, and alloying/resin mitigations.
+- [Hybrid vs. Homogeneous LTS Joints](concepts/HybridSolderJoints.md) — SAC-ball + Sn-Bi-paste joints: Bi mixing, paste:ball ratio, hot tearing, drop ranking.
 
 ## Syntheses
 - [Key Factors in the Stencil Printing Process](syntheses/key-factors-stencil-printing.md) — what determines print quality: process parameters, stencil/aperture design, powder/rheology, squeegee mechanics, and links to downstream defects.
@@ -97,4 +107,5 @@ This file is maintained by the LLM. Updated on every ingest.
 - [Why ORL0 Doesn't Mean Water-Washable](syntheses/orl0-not-water-washable.md) — why "OR" is a composition class, not a cleaning class; the partial-cleaning risk of washing a no-clean ORL0; how to choose a paste for a cleaned process.
 - [Diagnosing 0201 Tombstoning](syntheses/0201-tombstoning-diagnosis.md) — why pad-to-pad paste balance matters (NSMD pump-out), first three customer questions, copper and oven-orientation patterns, the signed SPI imbalance metric, and untangling a paste/powder/stencil change.
 - [Opening Cold Paste: Condensation, Solder Balling, Graping](syntheses/cold-paste-condensation-solder-balling.md) — what condensation does to a jar opened cold, how it becomes random balling and graping, why Type 4 is worse, and how to answer a supervisor who wants to warm jars on the oven.
+- [Why Sn42Bi58 Is Not a Drop-In for SAC305 on a Thin Laptop Board](syntheses/snbi-laptop-not-drop-in.md) — what Bi does in the joint, why drop and flex (not thermal cycling) are the laptop risks, hybrid SAC/SnBi joints, Pb hazard, and what to require instead.
 - [Does ROL1 Mean Non-RoHS?](syntheses/rol1-halides-vs-rohs.md) — what RoHS restricts vs. what the J-STD-004 halide digit means, halogen-free as a separate requirement, and a reply that makes no unsupported regulatory claim.

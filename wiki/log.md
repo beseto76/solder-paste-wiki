@@ -294,3 +294,48 @@ Parse recent entries: `grep "^## \[" wiki/log.md | tail -10`
 - **Session figure corrected:** the session answer cited 4–8 h paste warm-up; ingested sources give 2–6 h (container-size dependent). The synthesis uses the sourced range.
 - Flagged as general knowledge, not yet sourced: the full RoHS ten-substance list, IEC 61249-2-21 limits, steam-spatter and activator-budget mechanisms, lifted-end predictions for copper/oven patterns, and the ~5,000-placements-per-leg estimate.
 - Also published the lessons as a slide deck (claude.ai artifact "Solder Paste Field Cases").
+
+## [2026-10-17] graph | Knowledge graph rebuilt
+
+77 nodes, 497 edges (497 extracted, 0 inferred).
+
+## [2026-10-17] report | Graph health report generated
+
+77 nodes analyzed.
+
+## [2026-10-17] graph | Knowledge graph rebuilt
+- 77 nodes, 497 EXTRACTED edges (683 before dedup), 5 Louvain communities, 0 orphans, 0 phantom hubs.
+- Inference pass skipped (--no-infer): litellm not installed. Run with PYTHONUTF8=1 on Windows.
+
+## [2026-10-24] ingest | Low-temperature solder reliability batch (5 sources)
+- Searched for sources on Sn-Bi drop shock, bend testing and hybrid SAC/Sn-Bi joints; saved five to `raw/` and ingested them:
+  - Sn-Bi Low-Temperature Homogeneous Solder Joint Microstructure, Reliability and Failure Mechanism (Intel, 2020)
+  - Drop/Shock Behavior of Low Temperature Solder BGA (Auburn / Universal Instruments; summary page only)
+  - Properties of Mixing SAC Solder Alloys with Bismuth-Containing Solder Alloys (RIT, SMTA Journal)
+  - The Effect of Thermal Cycling Profile on Thermal Fatigue Performance (iNEMI LTSPR, SMTAI 2023)
+  - Low-Temperature Solder Paste: A Practical Sn-Bi Guide (JLCPCB, vendor blog)
+- Created: `concepts/HybridSolderJoints.md`, `entities/iNEMI.md`, `entities/Intel.md`, five source pages.
+- Updated: `LowTemperatureSolder` (rewritten), `ReliabilityTesting`, `ReflowSoldering`, `PostReflowDefects`, `index.md`, `overview.md`.
+- **Contradiction:** the deep-research report's unverified claim that hybrid systems reach SAC305-level drop shock conflicts with Intel's data, where hybrid joints were the weakest drop construction.
+- **Nuance recorded:** plain Sn-58Bi is fatigue-limited ([[crystals-11-00733-pdf]]), but enhanced LTS alloys matched SAC305 in iNEMI thermal cycling. Drop, not fatigue, is the main Bi weakness.
+- **Gaps:** no Sn-Bi bend-test source found; Intel result tables are images; Auburn paper is summary-only.
+
+## [2026-10-24] ingest | Sn-Bi Low-Temperature Homogeneous Solder Joint Microstructure, Reliability and Failure Mechanism (Intel)
+- Part of the low-temperature solder reliability batch above; source page `wiki/sources/sn-bi-low-temperature-homogeneous-solder-joint-microstructure-reliability-and-failure-mechanism.md`.
+
+## [2026-10-24] ingest | Drop/Shock Behavior of Low Temperature Solder BGA (Auburn / Universal Instruments)
+- Part of the low-temperature solder reliability batch above; source page `wiki/sources/drop-shock-behavior-of-low-temperature-solder-bga.md`.
+
+## [2026-10-24] ingest | Properties of Mixing SAC Solder Alloys with Bismuth-Containing Solder Alloys for a Low Reflow Temperature Process (RIT)
+- Part of the low-temperature solder reliability batch above; source page `wiki/sources/properties-of-mixing-sac-solder-alloys-with-bismuth-containing-solder-alloys-for-a-low-reflow-temperature-process.md`.
+
+## [2026-10-24] ingest | The Effect of Thermal Cycling Profile on Thermal Fatigue Performance of an 84-Pin Thin Core BGA with Hybrid, Homogeneous, and Resin Reinforced Low Temperature Solder Interconnects (iNEMI LTSPR)
+- Part of the low-temperature solder reliability batch above; source page `wiki/sources/the-effect-of-thermal-cycling-profile-on-thermal-fatigue-performance-hybrid-homogeneous-resin-reinforced-lts-inemi.md`.
+
+## [2026-10-24] ingest | Low-Temperature Solder Paste: A Practical Sn-Bi Guide (JLCPCB)
+- Part of the low-temperature solder reliability batch above; source page `wiki/sources/low-temperature-solder-paste-a-practical-sn-bi-guide-jlcpcb.md`.
+
+## [2026-10-24] query | Why Sn42Bi58 is not a drop-in for SAC305 on a thin laptop board
+- Saved `wiki/syntheses/snbi-laptop-not-drop-in.md` from the Socratic field-case session, now cited to the 2026-10-24 low-temperature solder batch. Added to `index.md`; cross-linked from `LowTemperatureSolder` and `HybridSolderJoints`.
+- **Session answer corrected:** the original answer listed long-term power cycling as a main laptop risk. Per iNEMI, enhanced LTS alloys match SAC305 in thermal cycling; the synthesis names drop and flex as the real risks.
+- Flagged as unsourced in the page: the 0.87 vs. 0.73 homologous-temperature figures (calculated) and the board-flex argument (no Sn-Bi bend-test source yet).
