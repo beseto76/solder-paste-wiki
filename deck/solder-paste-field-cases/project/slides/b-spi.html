@@ -1,0 +1,22 @@
+<section id="b-spi" style="background:#F5F2EB;color:#1B2631;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:32px">
+<h2 style="font-family:'Space Grotesk', Arial, sans-serif;font-size:70px;font-weight:700;line-height:1.1;color:#1B2631">The SPI metric that settles it</h2>
+<div style="display:flex;flex-direction:column;gap:12px;background:#16222E;padding:40px 48px;border-radius:16px">
+<p style="font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:62px;font-weight:500;color:#F2EEE6">(V<span style="color:#E8964A">A</span> − V<span style="color:#E8964A">B</span>) ÷ mean(V<span style="color:#E8964A">A</span>, V<span style="color:#E8964A">B</span>)</p>
+<p style="font-size:34px;line-height:1.4;color:#BFCAD3">Signed, per 0201, failing vs. passing parts, by refdes.</p>
+<p style="font-size:34px;line-height:1.4;color:#F2EEE6">Keep the sign: it shows <em>which</em> pad got more paste. If parts always lift off their lighter pad, the print did it. An absolute difference can't tell you that.</p>
+</div>
+<div style="display:flex;gap:32px">
+<div style="flex:1;display:flex;flex-direction:column;gap:12px;background:#FFFDF8;padding:36px 40px;border:1px solid #DED8CB;border-radius:16px">
+<h3 style="font-family:'Space Grotesk', Arial, sans-serif;font-size:38px;font-weight:700;line-height:1.2;color:#1B2631">More imbalance on failures</h3>
+<p style="font-size:34px;line-height:1.4;color:#3E4C59">The print is involved. Chase pad definition, aperture, gasketing.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px;background:#FFFDF8;padding:36px 40px;border:1px solid #DED8CB;border-radius:16px">
+<h3 style="font-family:'Space Grotesk', Arial, sans-serif;font-size:38px;font-weight:700;line-height:1.2;color:#1B2631">Same imbalance on both</h3>
+<p style="font-size:34px;line-height:1.4;color:#3E4C59">The deposit isn't it. Look at how each pad heats.</p>
+</div>
+</div>
+<p style="font-size:30px;line-height:1.4;color:#5A6570">Caveat: SPI measures volume, not wetting speed.</p>
+<p style="position:absolute;left:128px;bottom:64px;width:1040px;font-size:30px;color:#5A6570">Case B · 0201 tombstoning · 10</p>
+<div style="position:absolute;right:128px;bottom:52px;width:560px;display:flex;gap:16px;align-items:center;justify-content:end"><img src="/_blob/2e8da12f471c839319d9707be93a62a7" alt="Jimmy Kim" style="width:60px;height:60px;object-fit:cover;border-radius:50%;border:2px solid #A3540F"><p style="font-size:24px;white-space:nowrap;color:#5A6570">Jimmy Kim · Head of Sales, HET Korea</p></div>
+<aside>Not "SPI volume." The sign shows whether the heavier pad stayed down or lifted. The bigger deposit pulls harder when it melts, so a paste-driven tombstone stands up on its heavier pad and lifts the lighter one. Why not just compare absolute differences: |V_A − V_B| tells you how big the imbalance is but not which side it favours. A line whose imbalance points the same way on every failure (a stencil or print-direction bias) and a line with random scatter either way can give the same absolute number, and a part that lifted its heavier pad, which argues against the print, looks identical to one that lifted its lighter pad. Absolute values are fine as a quick screen; the sign is what diagnoses. This matches the Huang et al. production study, where tombstoning tracked the difference in volume between a part's two pads (at least 0.0102 cubic millimetres on an 0603), not the absolute volume on either pad. If the imbalance is the same on failing and passing parts, look at copper and oven heating. On the caveat: a faster-wetting new paste can magnify a thermal imbalance the old paste tolerated, so a flat result clears the deposit but not the paste entirely.</aside>
+</section>
