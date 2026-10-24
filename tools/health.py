@@ -30,6 +30,12 @@ import argparse
 from pathlib import Path
 from datetime import date
 
+# Force UTF-8 stdout/stderr so report emoji (✅ etc.) don't crash on
+# Windows terminals whose default codepage (e.g. cp1252) can't encode them.
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure"):
+        _stream.reconfigure(encoding="utf-8")
+
 # Bootstrap shared utilities
 sys.path.insert(0, str(Path(__file__).parent.parent))
 from tools._utils import REPO_ROOT, WIKI_DIR, INDEX_FILE, LOG_FILE, read_file, all_wiki_pages
