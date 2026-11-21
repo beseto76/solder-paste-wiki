@@ -2,8 +2,8 @@
 title: "Flux: Removing Existing Oxide vs. Preventing New Oxide"
 type: synthesis
 tags: [flux, oxide, activators, wetting, reflow, chemistry]
-sources: [back-to-the-basics-flux-mte-solutions-inc, rehology-wetting-characterizations-flux-smta-pdf, what-is-solder-paste-koki-company-limited, how-to-select-solder-paste-flux-pcbcart, how-to-choose-the-best-flux-for-soldering-electronics-jlcpcb, e39-s05-03-timothy-o-neil-pdf, solder-paste-type-3-vs-type-4-vs-type-5]
-last_updated: 2026-09-27
+sources: [back-to-the-basics-flux-mte-solutions-inc, differences-between-water-soluble-and-no-clean-solder-paste, rehology-wetting-characterizations-flux-smta-pdf, what-is-solder-paste-koki-company-limited, how-to-select-solder-paste-flux-pcbcart, how-to-choose-the-best-flux-for-soldering-electronics-jlcpcb, e39-s05-03-timothy-o-neil-pdf, solder-paste-type-3-vs-type-4-vs-type-5]
+last_updated: 2026-11-21
 ---
 
 # Flux: Removing Existing Oxide vs. Preventing New Oxide
@@ -30,7 +30,8 @@ last_updated: 2026-09-27
 
 ### What the wiki's sources say
 - Paste flux is resin (rosin or synthetic) + **activators** + thixotropic agents + solvents ([[what-is-solder-paste-koki-company-limited]]). The activators remove the oxide.
-- **Water-soluble fluxes** use strong organic acids (adipic, glutaric, citric). **No-clean fluxes** use weak organic acids (pKa > 4.5) that decompose above ~250 °C, plus chelating agents ([[how-to-choose-the-best-flux-for-soldering-electronics-jlcpcb]]).
+- **Water-soluble fluxes** use water-soluble **organic acids and amine compounds** ([[differences-between-water-soluble-and-no-clean-solder-paste]]); JLCPCB names adipic, glutaric and citric acid ([[how-to-choose-the-best-flux-for-soldering-electronics-jlcpcb]]). **No-clean fluxes** use weak organic acids (pKa > 4.5) that decompose above ~250 °C, plus chelating agents ([[how-to-choose-the-best-flux-for-soldering-electronics-jlcpcb]]).
+  - *Wording (corrected 2026-11-21):* this line used to call them "strong organic acids," following JLCPCB. That means stronger than the weak no-clean acids, not strong acids. With customers, say "organic acids and amines." Calling them "strong acids" is misleading and puts customers off a product we sell.
 - **Halide activators** work faster but raise corrosion and electromigration risk. Since 2011, J-STD-004 heats the flux before the halide test so halogen activators decompose as they would in soldering ([[FluxChemistry]], [[FluxClassification]]).
 - **Activity (L/M/H)** is graded partly by the copper-mirror test: how much of a thin copper film the flux strips ([[back-to-the-basics-flux-mte-solutions-inc]]).
 - In **no-clean** flux, the rosin/resin encapsulates leftover activator after reflow and renders it inert. That is why partial cleaning is dangerous: it can break the encapsulant and re-expose the activator ([[back-to-the-basics-flux-mte-solutions-inc]]).

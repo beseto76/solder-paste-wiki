@@ -2,8 +2,8 @@
 title: "Opening Cold Paste: Condensation, Solder Balling, Graping, and the Shift Supervisor"
 type: synthesis
 tags: [storage, handling, condensation, solder-balling, graping, powder-type, customer-case]
-sources: [solder-paste-storage-handling-best-practices-indium-corporation, solder-paste-type-3-vs-type-4-vs-type-5-pcbcart, solder-paste-type-3-vs-type-4-vs-type-5, solder-paste-wikipedia, the-ipc-j-std-004-defines-solder-flux-classification-by-applying-several-different-test-results-to-a, ipc-smt-paste-printing-process-ipc-610-common-smt-paste-printing-defects-and-trouble-shoots]
-last_updated: 2026-10-05
+sources: [solder-paste-storage-handling-best-practices-indium-corporation, solder-paste-type-3-vs-type-4-vs-type-5-pcbcart, solder-paste-type-3-vs-type-4-vs-type-5, solder-paste-wikipedia, the-ipc-j-std-004-defines-solder-flux-classification-by-applying-several-different-test-results-to-a, ipc-smt-paste-printing-process-ipc-610-common-smt-paste-printing-defects-and-trouble-shoots, what-is-solder-paste-koki-company-limited]
+last_updated: 2026-11-21
 ---
 
 # Opening Cold Paste: Condensation, Solder Balling, Graping, and the Shift Supervisor
@@ -62,6 +62,35 @@ That has it backwards: stirring is what spread the moisture. Water can't be stir
 - **Stop using it and scrap it.** Don't return it to the fridge or mix it into fresh paste.
 - **Check what it printed.** Inspect the shift's boards for solder balls and graping (AOI, plus X-ray where needed). Loose solder balls can come free later and short adjacent conductors ([[PostReflowDefects]]).
 - **Compare costs.** One jar costs far less than reworking a shift of boards or a field return.
+
+## 6. Variant: the re-refrigerated jar that "started failing this week" (2026-11-21 session)
+
+### Which warm-up time is right?
+- **What sets it:** how long the **center** of the container takes to reach room temperature. That depends on container size and format, fridge and room temperature, and the paste datasheet.
+- Indium ties 2–3 h to a 500–600 g jar. AIM's 4–6 h is a general, cautious rule with no container size attached ([[StorageHandling]]).
+- **Customer answer:** "It depends on the jar. Use the datasheet time for your container."
+- **Oven exhaust:** no, for the reasons in §4.
+- **Safe ways to speed it up:** a sealed jar in a room-temperature water bath, smaller containers, and staging jars ahead of the shift.
+
+### One full cycle of the jar: what escapes and what gets in
+
+| Step | Escapes | Gets in |
+|---|---|---|
+| Out of the fridge, opened cold | — | Moisture condenses onto the cold paste |
+| Open on the line for a shift | Solvent evaporates, so viscosity rises ([[StorageHandling]]) | Moisture (flux is hygroscopic, [[FluxChemistry]]) and oxygen, which oxidizes the powder. The flux–powder reaction continues at room temperature and uses up activator ([[flux-oxide-removal-vs-prevention]]). |
+| Back in the fridge, opened | — | Humid air trapped in the jar cools and its moisture condenses onto the paste *(mechanism is general knowledge; the "never re-refrigerate opened paste" rule is sourced, [[StorageHandling]])* |
+| Out again next morning | — | More condensation if it's opened before reaching room temperature |
+
+**Net effect:** water and oxide go up, solvent and activator go down, and none of it reverses. Each cycle builds on the last. The result is thicker paste, poorer release, and less flux left for reflow, which shows up as solder balls, graping and poor wetting. "It changes the rheology" is a label for this, not the mechanism.
+
+### Why now? Check before you blame the customer
+If the routine has run for months, something changed this week. Don't defend the paste, and don't blame the customer, until you've checked:
+- **The shipment.** How was it sent (cold packs, transit days, a weekend on a dock)? Was it refrigerated on arrival? Paste arriving above about 38 °C (100 °F) suggests damage in transit ([[solder-paste-storage-handling-best-practices-indium-corporation]]).
+- **What they saw opening it.** Mild flux separation is normal. Heavy separation, a crust or dry edges are red flags ([[StorageHandling]]).
+- **The lot.** Is it a new lot? Check the certificate of analysis and the expiry date (6–12 months refrigerated, [[what-is-solder-paste-koki-company-limited]]). Test a sample we kept from the same lot.
+- **Their side.** The fridge temperature log, higher humidity this week, a new operator or shift, a new stencil, board lot or profile.
+- **Ask for** lot numbers, the arrival temperature, the fridge log, and one unopened jar from the same lot. Test it side by side with their opened jar.
+- **What to say:** "Let's check the shipment and the lot together." The handling routine is still a real risk; it may have finally built up past the failure point. Raise it after the shipment and lot have been cleared.
 
 ## Contradictions and open points
 

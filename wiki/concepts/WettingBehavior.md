@@ -21,6 +21,7 @@ How well molten solder spreads on and bonds to a metal surface, driven by flux a
 ## Connections
 - [[SolderPaste]] — wetting behavior is a key functional property of the paste/flux system.
 - [[IntermetallicCompounds]] — successful wetting (oxide removal + solder/pad contact) is the precondition for IMC formation; NWO joints show no IMC on the pad as a diagnostic of wetting failure.
+- [[bga-corner-hip-vs-nwo]] — customer case applying the HnP/NWO mechanisms to corner failure-analysis signatures.
 - [[PostReflowDefects]] — HnP and NWO are BGA-specific defect types explained by wetting-behavior failure modes, alongside the passive-component defects (tombstoning, opens, shorts) covered elsewhere.
 - [[SolderPasteRheology]] — a related but distinct material characterization axis (bulk flow vs. surface wetting).
 

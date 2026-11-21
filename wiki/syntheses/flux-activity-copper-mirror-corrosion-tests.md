@@ -3,7 +3,7 @@ title: "Flux Activity Classification: Copper Mirror and Corrosion Tests"
 type: synthesis
 tags: [flux, j-std-004, ipc-tm-650, copper-mirror, corrosion, sir, classification]
 sources: [back-to-the-basics-flux-mte-solutions-inc, deep-research-report-advanced-solder-paste-technology-powder-metallurgy-chemical-classification-rheo, flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac, j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]
-last_updated: 2026-10-03
+last_updated: 2026-11-21
 ---
 
 # Flux Activity Classification: Copper Mirror and Corrosion Tests
@@ -11,6 +11,10 @@ last_updated: 2026-10-03
 **Question answered:** What are the copper mirror and corrosion tests that J-STD-004 uses to assign a flux's activity level (L / M / H)?
 
 Both tests come from the IPC test methods manual, **IPC-TM-650**. J-STD-004 uses their results to set the activity letter in the four-character designator, for example the **L** in ROL0 ([[FluxClassification]]).
+
+**The letter is earned by test results, not by recipe.** It doesn't record how much activator the formulator added. It records how the flux and its residue *behave* on copper and between conductors. Two fluxes with the same amount of activator can land at different levels, depending on which activator is used, how it breaks down in reflow, and what residue is left.
+
+**Terminology:** say **activity level**, not "activator level." Using the wrong term in front of a customer's chemist costs credibility.
 
 > **Sourcing note:** the wiki's sources give only the copper mirror pass/fail bands ([[back-to-the-basics-flux-mte-solutions-inc]]) and the method number 2.3.32 ([[deep-research-report-advanced-solder-paste-technology-powder-metallurgy-chemical-classification-rheo]]). The procedure details (film thickness, times, temperatures, humidity, magnification), the corrosion test, and the "worst result decides" rule are **general knowledge, not yet supported by an ingested source**. Check them against IPC-TM-650 and J-STD-004B before quoting them to a customer.
 

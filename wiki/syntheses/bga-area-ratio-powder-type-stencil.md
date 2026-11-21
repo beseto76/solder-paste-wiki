@@ -3,7 +3,7 @@ title: "BGA Area Ratio Check: Type 3 vs. Type 4 vs. Stencil Change (0.23 mm aper
 type: synthesis
 tags: [stencil-printing, area-ratio, powder-size, bga, customer-case]
 sources: [e39-s05-03-timothy-o-neil-pdf, solder-paste-type-3-vs-type-4-vs-type-5, solder-paste-sierra-circuits, 43-thesolderpasteprintingprocess-criticalparameters-defectscenarios-specifications-andcostreduction-, deep-research-report-advanced-solder-paste-technology-powder-metallurgy-chemical-classification-rheo]
-last_updated: 2026-10-03
+last_updated: 2026-11-21
 ---
 
 # BGA Area Ratio Check: Type 3 vs. Type 4 vs. Stencil Change
@@ -57,6 +57,39 @@ Source: [[SolderPowderParticleSize]], [[deep-research-report-advanced-solder-pas
 3. **Verify:** run SPI (solder paste inspection) on the BGA sites before and after, and compare the average transfer efficiency and how much it varies.
 
 **Open questions for the customer:** the BGA pitch and pad diameter (to decide whether the bigger-aperture option is possible); what else is on the board (whole-stencil change vs. step-down); and the defect they actually see. Insufficient paste and open joints point to release. Head-in-pillow or voiding would point toward reflow profile or flux ([[PostReflowDefects]]).
+
+## 4. Variant: 0.25 mm aperture, 0.4 mm pitch, 0.1 mm stencil (AR 0.625) (2026-11-21 session)
+
+**Area ratio:** 0.25 / 0.40 = **0.625**, about 5% below 0.66.
+
+**Ball rule. Give a verdict, not "close":**
+
+| Powder (max particle) | Five-ball (5 × max) | Six-ball (6 × max) |
+|---|---|---|
+| Type 3 (45 µm) | 225 µm: **passes**, 25 µm margin | 270 µm: **fails** by 20 µm |
+| Type 4 (38 µm) | 190 µm: passes | 228 µm: passes, 22 µm margin |
+
+The Type 3 verdict depends on which rule you use, so the design has very little margin. Some suppliers, including a major competitor, use the six-ball rule.
+
+**"Make the aperture bigger" is a trap at 0.4 mm pitch.**
+- Today the web between apertures is 400 − 250 = **150 µm**.
+- Reaching AR 0.66 at 0.1 mm needs a 264 µm aperture, which leaves a **136 µm** web.
+- That invites **bridging**. Growing the aperture past the pad also hurts the stencil's seal against the board, so paste smears underneath *(general knowledge)*.
+
+**The other lever is thickness (t in d/4t).**
+- A 0.08 mm stencil gives 250 / 320 = **0.78**.
+- The catch: the stencil prints the whole board, so thinning all of it cuts paste volume about 20% on every other part.
+- Use a **0.08 mm step-down at the BGA only** ([[solder-paste-sierra-circuits]]). A step needs clearance from neighboring apertures *(general knowledge)*.
+
+**Powder and area ratio aren't separate problems.**
+- The 0.66 guideline is for Type 3, and finer powder stretches reliable printing to somewhat lower area ratios ([[SolderPowderParticleSize]]).
+- Transfer efficiency ranks T5 > T4 > T3 over AR 0.38–0.80, but the gap narrows as AR falls ([[solder-paste-type-3-vs-type-4-vs-type-5]]). At 0.625, just under the line, Type 4 still gives a small gain in release.
+- **Type 5 doesn't keep scaling.** O'Neil found a modest T4→T5 gain that only showed up in a tightly controlled process ([[e39-s05-03-timothy-o-neil-pdf]]). Type 5 also has about 75% more surface area than Type 3, so more oxide, more graping and solder-ball risk, and higher cost ([[cold-paste-condensation-solder-balling]]).
+
+**Is the customer's move to Type 4 right? Yes, but not for an area-ratio reason.**
+- Area ratio is geometry, so Type 4 leaves it at 0.625.
+- Type 4 is right because it passes the six-ball rule where Type 3 fails, and it adds a small release gain at this marginal area ratio.
+- **Plan:** Type 4 plus a 0.08 mm step-down at the BGA, then verify with SPI.
 
 ## Caveats
 

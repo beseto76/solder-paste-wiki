@@ -3,7 +3,7 @@ title: "Does ROL1 Mean Non-RoHS? Halides vs. RoHS Restricted Substances"
 type: synthesis
 tags: [rohs, flux, j-std-004, halide, halogen-free, compliance, customer-case]
 sources: [back-to-the-basics-flux-mte-solutions-inc, flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac, j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder, differences-between-lead-free-and-leaded-solder-paste-in-smt-manufacturing, kester-sac305]
-last_updated: 2026-10-05
+last_updated: 2026-11-21
 ---
 
 # Does ROL1 Mean Non-RoHS? Halides vs. RoHS Restricted Substances
@@ -60,15 +60,37 @@ Correct the technical misunderstanding, point to formal documents for the legal 
 >
 > **For RoHS status, please rely on our formal documentation rather than the datasheet.** I've attached [our RoHS Declaration of Conformity / IPC-1752A material declaration] for [product name, alloy, part number], issued by our regulatory group. If your team has questions beyond what's in it, I'll connect you with them directly.
 >
-> **One question back:** does your requirement also include halogen-free (for example, a customer spec based on IEC 61249-2-21 limits)? That is a different requirement from RoHS, and ROL1 may not meet it. If it applies, we have [ROL0 / halogen-free product] and can send its documentation.
+> **One question back:** does your requirement also include halogen-free (for example, a customer spec based on IEC 61249-2-21 limits)? That is a different requirement from RoHS, and ROL1 may not meet it. If it applies, we have [halogen-free product] and can send its measured chlorine and bromine data.
 >
 > Best regards,
 > [Name]
 
 The reply confirms only what can be shown on paper: the flux code is defined by IPC, and RoHS status comes from the signed declaration, not from the applications engineer. Before sending, confirm the alloy on their part number is lead-free and that a current declaration exists for that exact SKU.
 
+## 5. Variant: "Halogen-free is what makes us RoHS compliant" (2026-11-21 session)
+
+> A buyer at a European medical device customer: "For RoHS compliance we need your halogen-free paste. Confirm that halogen-free is what makes us RoHS compliant."
+
+**Answer: no.** The lead-free alloy is what makes the paste RoHS compliant, mainly through lead at 0.1% (cadmium is 0.01%) in each homogeneous material (§1). A halogen-free paste made with a leaded alloy would still fail RoHS. A lead-free paste with halides can still pass.
+
+**State the overlap precisely.**
+- RoHS restricts two specific families of brominated flame retardants, PBB and PBDE, at 0.1% each. So bromine does come into RoHS, but only through those compounds. RoHS doesn't limit halogens or halides in general.
+- Halogen-free doesn't even guarantee the PBDE limit. PBDE is roughly 70–83% bromine, so 0.1% PBDE is only about 700–830 ppm bromine, which is under a 900 ppm halogen-free limit. *(This is a calculation, not from an ingested source.)*
+- **Wording a compliance engineer can't fault:** "RoHS restricts two specific families of brominated flame retardants (PBB and PBDE) at 0.1% each. It does not restrict halogens or halides in general. Halogen-free status is therefore neither required for nor proof of RoHS compliance."
+
+**What to send the buyer**
+- **RoHS proof:** the RoHS Declaration of Conformity for the exact part number and alloy, citing 2011/65/EU as amended by (EU) 2015/863, signed and dated. If they ask, add a material declaration or test data. Offer a REACH declaration too. *(Document names are general regulatory knowledge.)*
+- **On halogen-free,** since they asked for it, ask whether it's a real requirement (their spec, their OEM, a sustainability program) and which standard it follows, often IEC 61249-2-21.
+  - If it is a requirement, send measured chlorine and bromine data and the test method for the halogen-free product. A J-STD-004 code isn't evidence, because ROL0 isn't halogen-free.
+  - If it isn't, they don't need to change paste. For a medical device, a paste change would go through their change control and requalification.
+- **Medical devices** are covered by RoHS but have their own exemptions *(general knowledge)*. Leave anything beyond the declaration to the compliance team.
+
+**Draft reply**
+> "RoHS compliance comes from the lead-free alloy, not from halogen-free status. Attached is our RoHS Declaration of Conformity for [part number]; we can also provide a REACH declaration. If you also need halogen-free, which standard are you working to? We can send measured chlorine and bromine data for [halogen-free product] against it. If it isn't a requirement, your current paste already meets RoHS."
+
 ## Contradictions
 
+- **Reply template, corrected 2026-11-21:** the §4 draft offered "[ROL0 / halogen-free product]," which implied that ROL0 means halogen-free, contradicting §3. It now offers only the halogen-free product, with measured chlorine and bromine data.
 - **[[RoHS]] and [[FluxChemistry]] conflated halogen-free flux with RoHS compliance** ("halogen-free no-clean flux (ROL0) ... aligns with RoHS"). That is the same confusion the compliance manager made. Corrected on both pages on 2026-10-05 with a dated note; the original wording came from [[solder-paste-wikipedia]] and [[differences-between-water-soluble-and-no-clean-solder-paste]].
 
 ## Related
