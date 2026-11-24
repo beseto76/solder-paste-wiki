@@ -373,3 +373,19 @@ Parse recent entries: `grep "^## \[" wiki/log.md | tail -10`
 - `rol1-halides-vs-rohs` section 5: halogen-free buyer variant, precise PBB/PBDE wording, what to send (RoHS DoC, material declaration, REACH), how to handle the halogen-free request. `RoHS` concept got a one-line overlap note.
 - **Corrections:** (1) `rol1-halides-vs-rohs` reply template offered "[ROL0 / halogen-free product]", which implied ROL0 = halogen-free; fixed. (2) Session answers, not wiki pages: "enlarge the aperture" was given without the 0.4 mm-pitch bridging limit, and the ball rule and area ratio were first treated as separate problems. Both are corrected in the synthesis.
 - Flagged as unsourced: the PBDE bromine-fraction calculation, RoHS document names, medical-device exemptions, the headspace-condensation mechanism, step-stencil clearance, and warpage measurement.
+
+## [2026-11-25] lint | External gap review of ROL0 vs. ROL1 content
+- Reviewed `rol0-vs-rol1-gap-summary.md` (an outside review of a ROL0/ROL1 transcript) against `rol0-vs-rol1-flux-designator` and `rol1-halides-vs-rohs`. Most gaps map to the first page. Several wording items ("ten times the room", "strong cleaners", "surface insulation data", "seals most of it") appear only in the transcript, not in the wiki.
+- `rol0-vs-rol1-flux-designator` corrections:
+  - "0" changed from "none detected" to "below the 0-grade limit"
+  - ROL0/ROL1 are the same code fields, not the same formulation
+  - the activity tests rate residue risk, not soldering performance
+  - migration needs voltage bias
+  - rosin encapsulation is qualified
+  - the medical claim is flagged
+  - ROL0 isn't automatically more reliable, and no-clean isn't halide-free
+  - a ROL0 alternative is a qualification candidate; deviation and engineering change are separate routes
+  - the Nexus example is attributed to the source, which doesn't say the formulation was unchanged
+  - the J-STD-001D revision and the laminate scope of IEC 61249-2-21 are flagged
+- `rol1-halides-vs-rohs`: matching fixes to the §2 designator bullets and the IEC note in §3.
+- Not verified: the full normative texts of J-STD-004 (latest revision) and J-STD-001 are still not ingested.

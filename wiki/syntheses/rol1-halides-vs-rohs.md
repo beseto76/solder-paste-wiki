@@ -3,7 +3,7 @@ title: "Does ROL1 Mean Non-RoHS? Halides vs. RoHS Restricted Substances"
 type: synthesis
 tags: [rohs, flux, j-std-004, halide, halogen-free, compliance, customer-case]
 sources: [back-to-the-basics-flux-mte-solutions-inc, flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac, j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder, differences-between-lead-free-and-leaded-solder-paste-in-smt-manufacturing, kester-sac305]
-last_updated: 2026-11-21
+last_updated: 2026-11-25
 ---
 
 # Does ROL1 Mean Non-RoHS? Halides vs. RoHS Restricted Substances
@@ -35,14 +35,14 @@ PBB and PBDE contain bromine, which may be the source of the confusion, but they
 
 ROL1 is an **IPC J-STD-004 flux classification** ([[FluxClassification]], [[rol0-vs-rol1-flux-designator]]):
 - **RO**: rosin-based.
-- **L**: low activity (copper mirror, corrosion and SIR tests; [[flux-activity-copper-mirror-corrosion-tests]]).
-- **1**: contains halide, below 0.5% by weight for the L class. The **0** grade means none detected.
+- **L**: low activity, rated by copper mirror, halide content, corrosion and SIR tests ([[flux-activity-copper-mirror-corrosion-tests]]). These tests rate the risk from the residue, not how well the flux solders.
+- **1**: halide above the 0-grade limit, but under 0.5% by weight. That 0.5% band is for L1 only. The **0** grade means halide below the 0-grade limit, which isn't necessarily zero: the sources give < 0.05% or 0.0% ([[rol0-vs-rol1-flux-designator]]).
 
-So the compliance team is half right: ROL1 does mean the flux contains halide. Strictly, the "1" says that, not the "L". But J-STD-004 is a **performance and reliability** classification, not a legal compliance status, and halide content is not a RoHS criterion.
+So the compliance team is half right: ROL1 does mean the flux contains halide. Strictly, the "1" says that, not the "L". But J-STD-004 classifies the flux by composition, residue activity and halide content. It isn't a legal compliance status, and halide content is not a RoHS criterion.
 
 ## 3. Where halogens do matter
 
-- **Halogen-free** requirements usually come from customer specs or eco-labels, often modeled on IEC 61249-2-21 (Cl < 900 ppm, Br < 900 ppm, total < 1500 ppm). If that is the customer's real requirement, ROL1 may well fail it, and the answer is a halogen-free product, not a RoHS argument. *IEC limits: general knowledge, flagged as in [[rol0-vs-rol1-flux-designator]].*
+- **Halogen-free** requirements usually come from customer specs or eco-labels, often modeled on IEC 61249-2-21 (Cl < 900 ppm, Br < 900 ppm, total < 1500 ppm). That standard is written for PCB laminates; solder material specs borrow its limits, but it isn't a solder paste requirement in itself. If halogen-free is the customer's real requirement, ROL1 may well fail it, and the answer is a halogen-free product, not a RoHS argument. *IEC limits: general knowledge, flagged as in [[rol0-vs-rol1-flux-designator]].*
 - **ROL0 is not the same as halogen-free** either ([[rol0-vs-rol1-flux-designator]]).
 - **REACH** is a separate EU regulation with its own substance list (SVHCs) and its own declaration.
 
@@ -89,6 +89,14 @@ The reply confirms only what can be shown on paper: the flux code is defined by 
 > "RoHS compliance comes from the lead-free alloy, not from halogen-free status. Attached is our RoHS Declaration of Conformity for [part number]; we can also provide a REACH declaration. If you also need halogen-free, which standard are you working to? We can send measured chlorine and bromine data for [halogen-free product] against it. If it isn't a requirement, your current paste already meets RoHS."
 
 ## Contradictions
+
+- **Corrected 2026-11-25 (external gap review):**
+  - §2 said the 0 grade means "none detected"; it now means below the 0-grade limit.
+  - The activity test list now includes halide content.
+  - J-STD-004 was called a "performance and reliability" classification. It's a classification, not a measure of soldering performance.
+  - §3 now notes that IEC 61249-2-21 covers laminates.
+
+  The fuller corrections are in [[rol0-vs-rol1-flux-designator]].
 
 - **Reply template, corrected 2026-11-21:** the §4 draft offered "[ROL0 / halogen-free product]," which implied that ROL0 means halogen-free, contradicting §3. It now offers only the halogen-free product, with measured chlorine and bromine data.
 - **[[RoHS]] and [[FluxChemistry]] conflated halogen-free flux with RoHS compliance** ("halogen-free no-clean flux (ROL0) ... aligns with RoHS"). That is the same confusion the compliance manager made. Corrected on both pages on 2026-10-05 with a dated note; the original wording came from [[solder-paste-wikipedia]] and [[differences-between-water-soluble-and-no-clean-solder-paste]].

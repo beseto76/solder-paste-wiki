@@ -3,7 +3,7 @@ title: "ROL0 vs. ROL1: Decoding the J-STD-004 Flux Designator"
 type: synthesis
 tags: [flux, j-std-004, j-std-001, halide, classification, customer-case, medical]
 sources: [back-to-the-basics-flux-mte-solutions-inc, flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac, j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder, choosing-the-correct-flux-types-and-their-advantages-disadvantages, deep-research-report-advanced-solder-paste-technology-powder-metallurgy-chemical-classification-rheo]
-last_updated: 2026-11-21
+last_updated: 2026-11-25
 ---
 
 # ROL0 vs. ROL1: Decoding the J-STD-004 Flux Designator
@@ -12,36 +12,41 @@ last_updated: 2026-11-21
 
 ## 1. What R-O-L-0 means
 
-The code comes from **IPC J-STD-004**, "Requirements for Soldering Fluxes." The latest revision covered by an ingested source is J-STD-004B Amendment 1 (2011), per a source last updated in 2020; any later revision isn't in the wiki. Every flux gets a four-character label based on test results ([[FluxClassification]], [[IPC]]):
+The code comes from **IPC J-STD-004**, "Requirements for Soldering Fluxes." The latest revision covered by an ingested source is J-STD-004B Amendment 1 (2011), per a source last updated in 2020; any later revision isn't in the wiki. Every flux gets a four-character label in three fields ([[FluxClassification]], [[IPC]]). The composition letters come from what the flux is made of. The activity letter and the halide digit come from test results.
 
 | Characters | Meaning | Options |
 |---|---|---|
-| **RO** | **Composition**: what the main non-volatile part of the flux is made of | **RO** rosin (natural), **RE** resin (synthetic), **OR** organic (no rosin or resin base), **IN** inorganic |
-| **L** | **Activity**: how aggressive the flux and its leftover residue are | **L** low, **M** moderate, **H** high. Set by copper mirror, corrosion and SIR tests; see [[flux-activity-copper-mirror-corrosion-tests]] |
-| **0** | **Halide indicator**: whether halides (chloride, bromide) are present | **0** none detected, **1** present |
+| **RO** | **Composition**: the largest constituent of the non-volatile part of the flux | **RO** rosin (natural), **RE** resin (synthetic), **OR** organic (no rosin or resin base), **IN** inorganic |
+| **L** | **Activity**: how corrosive and conductive the flux and its residue are | **L** low, **M** moderate, **H** high. Set by chemical tests (copper mirror, halide content), a corrosion test and an electrical reliability test (SIR); see [[flux-activity-copper-mirror-corrosion-tests]]. These tests rate the risk from the residue. They don't measure how well the flux solders. |
+| **0** | **Halide indicator**: how much halide (chloride, bromide) the flux contains | **0** below the 0-grade limit (not necessarily zero; see §2), **1** above it, within the band for that activity level |
 
-So **ROL0** is a rosin-based flux with low activity and no halides. That's the standard no-clean profile ([[back-to-the-basics-flux-mte-solutions-inc]]). **ROL1** is the same in every way except the last character: rosin-based, low activity, but with some halide.
+So **ROL0** is rosin-based, low activity, with halide below the 0-grade limit. It's a common no-clean profile ([[back-to-the-basics-flux-mte-solutions-inc]]). **ROL1** shares the first three characters (rosin-based, low activity) but allows more halide, up to 0.5%.
 
-Two things the code does **not** tell you:
-- **Whether the board must be cleaned.** The code describes chemistry, not cleaning. A "no-clean" claim comes from the supplier's data and the customer's process.
-- **The exact formulation.** A ROL1 could be a full rosin flux or a no-clean with some rosin in it ([[choosing-the-correct-flux-types-and-their-advantages-disadvantages]]).
+What the code does **not** tell you:
+- **The formulation.** A shared code only means the same classification. Two fluxes with the same code, or a ROL0 and a ROL1, can differ in activators, rosin content and residue. A ROL1 could be a full rosin flux or a no-clean with some rosin in it ([[choosing-the-correct-flux-types-and-their-advantages-disadvantages]]).
+- **Soldering performance or reliability on a given assembly.** That needs testing on the customer's own boards and process.
+- **Whether the board must be cleaned.** The code describes chemistry, not cleaning. A "no-clean" claim comes from the supplier's data and the customer's process. No-clean doesn't mean halide-free: J-STD-001D allows L1 fluxes for no-clean, except organic L1 (§3).
 
 ## 2. The difference between 0 and 1
 
-**Both are still low activity.** ROL1 has passed the same low-activity tests as ROL0. The only difference is the halide content:
+**Both are low activity.** Both passed the low-activity tests. In the code, the only difference is the halide band. In the actual product, other things can differ too (§1).
 
 | Designator | Halide content (by weight) |
 |---|---|
-| **L0** | None detected: **< 0.05%** ([[deep-research-report-advanced-solder-paste-technology-powder-metallurgy-chemical-classification-rheo]]) or **0.0%** ([[flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac]]). See the open conflict below. |
-| **L1** | **< 0.5%** |
+| **L0** | Below the 0-grade limit: **< 0.05%** ([[deep-research-report-advanced-solder-paste-technology-powder-metallurgy-chemical-classification-rheo]], citing 004B) or **0.0%** ([[flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac]], revision not stated). See the open conflict below. |
+| **L1** | **< 0.5%**. This band is for L1 only. |
 | M1 / H1, for comparison | 0.5–2.0% / > 2.0% |
 
-**Why halides matter** ([[FluxClassification]]):
-- They make the flux clean the metal more effectively, so solder wets faster and more reliably, especially on oxidized or hard-to-solder surfaces.
-- The risk: halide residue left on the board can absorb moisture and become active again. That can cause corrosion and electrochemical migration, where metal grows between conductors and causes leakage or shorts. The surrounding rosin seals the residue in and reduces this risk.
-- This is why reliability-focused specs, including many medical ones, call out L0.
+*These are the bands the wiki's sources give. Check them against the revision the customer's spec cites before quoting them as current.*
 
-**The test has changed over time** ([[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]]):
+**Why halides matter** ([[FluxClassification]], [[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]]):
+- **Benefit:** halide-containing activators boost the oxide removal of the flux's organic acids, so solder wets faster, especially on oxidized or hard-to-solder surfaces. The source's trade-off: lower halide gives more reliable joints but slower soldering.
+- **Risk:** halide residue is ionic. When moisture is present, the ions become mobile. That can cause corrosion. With a voltage across nearby conductors, it can also cause electrochemical migration: metal grows between the conductors, causing leakage currents or short circuits. *(The need for bias in migration is general knowledge, not from an ingested source.)*
+- **Encapsulation:** rosin residue can encapsulate leftover activator, which lowers the risk ([[back-to-the-basics-flux-mte-solutions-inc]]; [[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]] says so for cored wire). How well it does depends on the formulation, the amount of residue and the process. For example, partial cleaning breaks the encapsulation.
+- **ROL0 is not automatically more reliable than ROL1.** Reliability depends on residue chemistry, process and operating conditions. The source says halides need not be avoided if the flux is tested to the latest method and the spec permits it.
+- Some reliability-focused specs call out L0 anyway, as this customer's does. *(No ingested source says how common this is in medical.)*
+
+**The test has changed over time.** The history comes from [[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]], a cored-wire maker's Q&A; [[deep-research-report-advanced-solder-paste-technology-powder-metallurgy-chemical-classification-rheo]] gives the same 2011 heated-extraction change for paste fluxes:
 
 | Year | Halide test |
 |---|---|
@@ -50,29 +55,33 @@ Two things the code does **not** tell you:
 | 2008 (J-STD-004B) | IC required, but unheated, so bound halogens are still missed |
 | 2011 (004B Amendment 1) | Sample heated before measuring (IPC-TM-650 2.3.28.1), so halogen-containing ingredients break down the way they do during soldering |
 
-A flux labeled ROL0 under an older method could test as ROL1 today without any change to its chemistry. Example: Nexus Nu-Clear went ROL0 (1995) → ROL0 (2004) → ROL1 (2008) → ROM1 (2011) ([[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]]). Ask which revision the customer's spec cites, and which revision our datasheet was tested to.
+A flux labeled ROL0 under an older method could test as ROL1 today. Example: the source reports Nexus Nu-Clear as ROL0 (1995) → ROL0 (2004) → ROL1 (2008) → ROM1 (2011) ([[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]]). The source presents these as reclassifications from better tests, but it doesn't state that the formulation stayed the same. Ask which revision the customer's spec cites, and which revision our datasheet was tested to.
 
 **Halogen vs. halide.** A *halogen* is the element: fluorine, chlorine, bromine or iodine. A *halide* is that element as a negative ion (Cl⁻, Br⁻). Halides are what dissolve in moisture and corrode. A flux can carry halogen in two forms:
 - **Free ionic halide**, already an ion. Every method detects it.
 - **Bound inside an organic activator molecule**, not yet an ion. Silver chromate and unheated IC both miss it, because they detect ions.
 
-**Why the heated method matters.** Reflow heat breaks the bond and releases the bound halogen as a halide on the board, which is how halogen-activated fluxes are designed to work. The source puts it as: they "do not turn into halides until the point of use when heat is applied." Heating the sample first measures the halide the board will actually see after soldering ([[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]]).
+**Why the heated method matters.** In halogen-activated fluxes, reflow heat breaks the bond and releases the bound halogen as a halide on the board, which is how halogen-activated fluxes are designed to work. The source puts it as: they "do not turn into halides until the point of use when heat is applied." Heating the sample first measures the halide the board will actually see after soldering ([[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]]).
 
 ## 3. Answer to the customer: not a straight yes
 
-- **J-STD-001 itself would allow ROL1.** J-STD-001D §3.3 permits L0 and L1 fluxes of rosin, resin or organic composition, except that organic L1 can't be used for no-clean soldering ([[flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac]]). But the customer's own spec is stricter: it says ROL0. A customer spec overrides the general standard, so using ROL1 is a **spec deviation** that only the customer can approve.
-- **Medical devices raise the bar.** Changing a material named in the spec will likely need a formal change through their quality system, plus reliability evidence on their own assembly (SIR and electrochemical migration testing).
+- **J-STD-001 itself would allow ROL1.** J-STD-001D §3.3 permits L0 and L1 fluxes of rosin, resin or organic composition, except that organic L1 can't be used for no-clean soldering ([[flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac]]). But the customer's own spec is stricter: it says ROL0. A customer spec overrides the general standard, so only the customer can approve ROL1. *J-STD-001D is the revision in the wiki's source. Check the revision the customer builds to.*
+- **There are two approval routes, and the customer picks one:**
+  - a **deviation**: documented approval to use ROL1 against the current spec, usually temporary or limited to certain lots or builds
+  - an **engineering change**: a permanent spec revision through their change control
+
+  For a medical device, either one will need reliability evidence on their own assembly (SIR and electrochemical migration testing).
 
 **Suggested reply**
-1. "As written, no. Your spec requires ROL0 and our paste is ROL1, so it would need a deviation that your engineering team approves."
-2. Offer our **ROL0 paste** if we make one in the same alloy and powder type. That's the easiest path.
+1. "As written, no. Your spec requires ROL0 and our paste is ROL1, so it would need your approval as a deviation or an engineering change."
+2. Offer our **ROL0 paste** if we make one in the same alloy and powder type. It's a qualification candidate, not a drop-in replacement. A different flux still needs their qualification (print, reflow, SIR) and approval through their change control.
 3. If they still want this paste, offer the data a deviation would need:
    - The actual measured halide content, ideally well under the 0.5% maximum
    - Which J-STD-004 revision it was tested to
    - SIR, corrosion and electrochemical migration results
    - Whether they clean the boards after soldering
 
-**ROL0 is not the same as "halogen-free."** Halogen-free is a separate rule (for example IEC 61249-2-21: chlorine and bromine each under 900 ppm, 1500 ppm total). If their spec also says halogen-free, check that as a separate requirement. *This figure is general knowledge, not yet supported by an ingested source.*
+**ROL0 is not the same as "halogen-free."** Halogen-free is a separate rule (for example IEC 61249-2-21: chlorine and bromine each under 900 ppm, 1500 ppm total). If their spec also says halogen-free, check that as a separate requirement. IEC 61249-2-21 is written for PCB laminates. Specs for solder materials often borrow its limits, but it isn't a solder paste standard. *The figures and the scope are general knowledge, not yet supported by an ingested source.*
 
 ## 4. Two follow-up scenarios (2026-11-21 session)
 
@@ -82,7 +91,7 @@ A flux labeled ROL0 under an older method could test as ROL1 today without any c
 
 Push back on three points:
 1. **The standard.** J-STD-001D §3.3 says organic L1 is not for no-clean soldering ([[flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac]]). A manufacturer building to J-STD-001 can't use ORL1 as a no-clean. *Check this against the J-STD-001 revision they actually build to; the wiki's source covers revision D.*
-2. **"Same activity" is wrong.** The L matches, but the 1 doesn't. ORL1 has halides (up to 0.5%) and our paste has none. Halides can come back to life with moisture, and an OR paste has little or no rosin covering the leftover activator.
+2. **"Same activity" is wrong.** The L matches, but the 1 doesn't. ORL1 allows halide up to 0.5%; ours is in the 0 grade. Halide residue becomes mobile when moisture is present, and an OR paste has little or no rosin to encapsulate leftover activator.
 3. **Cost of ownership.** Halide residue under a no-clean process pushes them toward washing. That means a wash line, DI water and cleanliness testing, so the cheap paste stops being cheap. Any paste change also needs requalification on their boards (SIR, corrosion), plus their customer's approval if the spec names a designator. *(The cost framing is sales guidance from the session, not an ingested source; [[FluxChemistry]] has the cleaning-cost figures.)*
 
 ### B. A 2005 competitor ROL0 datasheet vs. our ROL0
@@ -99,6 +108,19 @@ Push back on three points:
 
 - **What "0" means for halide content:** < 0.05% vs. 0.0% (see the table in section 2). Unresolved until J-STD-004B itself is ingested.
 - **Which document restricts flux in an assembly:** AIM attributes a "ROL0 or ROL1" rule to IPC-A-610, while EPTAC places it in J-STD-001D §3.3 ([[FluxClassification]]).
+
+## Corrections (2026-11-25, from an external gap review)
+
+- "0" meant "none detected" or "no halides." It now means below the 0-grade limit, which one source puts at < 0.05%.
+- "ROL1 is the same in every way" as ROL0 now refers only to the code. Formulation, performance and reliability can differ.
+- The activity tests now include halide content, and the page says they rate residue risk, not soldering performance.
+- Electrochemical migration now includes voltage bias. "Become active again" became "ions become mobile when moisture is present."
+- "Rosin seals the residue in" is now qualified: it depends on formulation, residue amount and process. The source for it is a cored-wire source.
+- "Many medical specs call out L0" is now flagged as unsourced.
+- The page now says that ROL0 isn't automatically more reliable, and that no-clean isn't the same as halide-free.
+- A ROL0 alternative is now a qualification candidate, not a drop-in. Deviation and engineering change are now separate routes.
+- The Nexus example now says only that it was reclassified; the source doesn't say the formulation was unchanged.
+- The page now flags the J-STD-001D revision and notes that IEC 61249-2-21 covers laminates.
 
 ## Related
 
