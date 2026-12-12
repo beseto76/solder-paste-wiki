@@ -3,7 +3,7 @@ title: "ROL0 vs. ROL1: Decoding the J-STD-004 Flux Designator"
 type: synthesis
 tags: [flux, j-std-004, j-std-001, halide, classification, customer-case, medical]
 sources: [back-to-the-basics-flux-mte-solutions-inc, flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac, j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder, choosing-the-correct-flux-types-and-their-advantages-disadvantages, deep-research-report-advanced-solder-paste-technology-powder-metallurgy-chemical-classification-rheo]
-last_updated: 2026-11-25
+last_updated: 2026-12-12
 ---
 
 # ROL0 vs. ROL1: Decoding the J-STD-004 Flux Designator
@@ -12,7 +12,7 @@ last_updated: 2026-11-25
 
 ## 1. What R-O-L-0 means
 
-The code comes from **IPC J-STD-004**, "Requirements for Soldering Fluxes." The latest revision covered by an ingested source is J-STD-004B Amendment 1 (2011), per a source last updated in 2020; any later revision isn't in the wiki. Every flux gets a four-character label in three fields ([[FluxClassification]], [[IPC]]). The composition letters come from what the flux is made of. The activity letter and the halide digit come from test results.
+The code comes from **IPC J-STD-004**, "Requirements for Soldering Fluxes." The current revision is **J-STD-004D** (listed by ANSI as 2024). The limits on this page are from J-STD-004B Amendment 1 (2011), because 004D's tables aren't public. Every flux gets a four-character label in three fields ([[FluxClassification]], [[IPC]]). The composition letters come from what the flux is made of. The activity letter and the halide digit come from test results.
 
 | Characters | Meaning | Options |
 |---|---|---|
@@ -31,13 +31,13 @@ What the code does **not** tell you:
 
 **Both are low activity.** Both passed the low-activity tests. In the code, the only difference is the halide band. In the actual product, other things can differ too (§1).
 
-| Designator | Halide content (by weight) |
+| Designator | Halide content (by weight of flux solids) |
 |---|---|
-| **L0** | Below the 0-grade limit: **< 0.05%** ([[deep-research-report-advanced-solder-paste-technology-powder-metallurgy-chemical-classification-rheo]], citing 004B) or **0.0%** ([[flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac]], revision not stated). See the open conflict below. |
+| **L0** | **< 0.05%** (J-STD-004B Amendment 1, 2011). The 1995 original said 0.0%. See the resolved conflict below. |
 | **L1** | **< 0.5%**. This band is for L1 only. |
 | M1 / H1, for comparison | 0.5–2.0% / > 2.0% |
 
-*These are the bands the wiki's sources give. Check them against the revision the customer's spec cites before quoting them as current.*
+*Checked against IPC's public preview of J-STD-004B Amendment 1 (reference 3 in [[flux-activity-copper-mirror-corrosion-tests]]). Check the revision the customer's spec cites before quoting them as current.*
 
 **Why halides matter** ([[FluxClassification]], [[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]]):
 - **Benefit:** halide-containing activators boost the oxide removal of the flux's organic acids, so solder wets faster, especially on oxidized or hard-to-solder surfaces. The source's trade-off: lower halide gives more reliable joints but slower soldering.
@@ -46,14 +46,14 @@ What the code does **not** tell you:
 - **ROL0 is not automatically more reliable than ROL1.** Reliability depends on residue chemistry, process and operating conditions. The source says halides need not be avoided if the flux is tested to the latest method and the spec permits it.
 - Some reliability-focused specs call out L0 anyway, as this customer's does. *(No ingested source says how common this is in medical.)*
 
-**The test has changed over time.** The history comes from [[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]], a cored-wire maker's Q&A; [[deep-research-report-advanced-solder-paste-technology-powder-metallurgy-chemical-classification-rheo]] gives the same 2011 heated-extraction change for paste fluxes:
+**The test has changed over time.** The history comes from [[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]], a cored-wire maker's Q&A; [[deep-research-report-advanced-solder-paste-technology-powder-metallurgy-chemical-classification-rheo]] gives the same 2011 change for fluxes in general. For paste, the heating claim is disputed (see the open conflicts):
 
 | Year | Halide test |
 |---|---|
 | 1995 (J-STD-004) | Silver chromate wet-chemical test, which misses halogen-containing ingredients that aren't already in ionic form |
 | 2004 (J-STD-004A) | Silver chromate or ion chromatography (IC), either one allowed |
 | 2008 (J-STD-004B) | IC required, but unheated, so bound halogens are still missed |
-| 2011 (004B Amendment 1) | Sample heated before measuring (IPC-TM-650 2.3.28.1), so halogen-containing ingredients break down the way they do during soldering |
+| 2011 (004B Amendment 1) | Per Warton, for cored wire: sample heated before measuring (IPC-TM-650 2.3.28.1), so halogen-containing ingredients break down the way they do during soldering |
 
 A flux labeled ROL0 under an older method could test as ROL1 today. Example: the source reports Nexus Nu-Clear as ROL0 (1995) → ROL0 (2004) → ROL1 (2008) → ROM1 (2011) ([[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]]). The source presents these as reclassifications from better tests, but it doesn't state that the formulation stayed the same. Ask which revision the customer's spec cites, and which revision our datasheet was tested to.
 
@@ -62,6 +62,8 @@ A flux labeled ROL0 under an older method could test as ROL1 today. Example: the
 - **Bound inside an organic activator molecule**, not yet an ion. Silver chromate and unheated IC both miss it, because they detect ions.
 
 **Why the heated method matters.** In halogen-activated fluxes, reflow heat breaks the bond and releases the bound halogen as a halide on the board, which is how halogen-activated fluxes are designed to work. The source puts it as: they "do not turn into halides until the point of use when heat is applied." Heating the sample first measures the halide the board will actually see after soldering ([[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]]).
+
+**This is a cored-wire source.** For paste, IPC-TM-650 2.3.28.1 only soaks the sample at 80 °C, far below reflow temperature, so it may not release bound halogens. Don't promise a customer that a "0" on a paste rules them out ([[flux-activity-copper-mirror-corrosion-tests]], open conflict).
 
 ## 3. Answer to the customer: not a straight yes
 
@@ -98,16 +100,28 @@ Push back on three points:
 
 > "Yours is ROL0 too, so they're equivalent."
 
-- **A 2005 datasheet was tested to J-STD-004A (2004).** That means silver chromate or unheated IC. Neither detects bound halogens.
-- **The heated method arrived about six years later,** in J-STD-004B Amendment 1 (2011), IPC-TM-650 2.3.28.1. So a 2005 "0" can't rule out halogen-containing activators. Retested today, the same paste could come out ROL1 or worse (see the Nexus Nu-Clear example in §2).
-- **Suggested line:** "Our ROL0 is tested to J-STD-004B Amendment 1 or later, with IPC-TM-650 2.3.28.1. That 2005 ROL0 was tested to J-STD-004A, which doesn't detect bound halogens. Ask the competitor for a current retest." *Check which revision and method our own datasheet cites before saying this.*
+- **A 2005 datasheet most likely means J-STD-004A (2004).** That revision allowed silver chromate or IC. Per Warton, neither one detected bound halogens.
+- **The rules tightened afterwards.** IC became mandatory in 2008 (004B), and the extraction changed again in 2011 (Amendment 1). Retested today, the same paste could come out ROL1 or worse (see the Nexus Nu-Clear example in §2, which is a cored wire).
+- **The method number proves nothing by itself.** IPC-TM-650 2.3.28.1 is dated June 2004, so an older datasheet can cite it too. Ask for the J-STD-004 revision.
+- **Suggested line:** "Our ROL0 is classified to J-STD-004B Amendment 1 or later, which requires ion chromatography. A 2005 ROL0 was probably classified to J-STD-004A, which still allowed an older halide test. Ask the competitor for a current classification report." *Check which revision our own datasheet cites before saying this. Don't claim that our "0" rules out bound halogens. If that matters to the customer, offer a separate halogen test (EN 14582).*
 - **Even with both tested the same way,** one code only means both pastes passed the same pass/fail tests. It doesn't make them equivalent in printing, wetting or residue.
 - **What to ask for:** the revision and halide method behind each ROL0, the measured halide value, and current SIR and corrosion data.
 
 ## Open conflicts
 
-- **What "0" means for halide content:** < 0.05% vs. 0.0% (see the table in section 2). Unresolved until J-STD-004B itself is ingested.
+- **Does the halide test catch bound halogens in solder paste?** Warton says the 2011 method does, by heating, but for cored wire. The published paste method is an 80 °C soak, and Indium says the test is run on unheated flux. Details in [[flux-activity-copper-mirror-corrosion-tests]].
 - **Which document restricts flux in an assembly:** AIM attributes a "ROL0 or ROL1" rule to IPC-A-610, while EPTAC places it in J-STD-001D §3.3 ([[FluxClassification]]).
+
+## Resolved conflict
+
+- **What "0" means for halide content:** 0.0% is the 1995 limit, which the EPTAC slides show ([[flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac]]). < 0.05% of flux solids is the J-STD-004B Amendment 1 (2011) limit, which [[deep-research-report-advanced-solder-paste-technology-powder-metallurgy-chemical-classification-rheo]] gives.
+
+## Corrections (2026-12-12, from an external fact-check)
+
+- The "0" limit conflict is resolved: the two figures come from different revisions.
+- J-STD-004D is now named as the current revision.
+- The heated-test explanation is now limited to cored wire. The suggested line in §4B no longer implies that our "0" rules out bound halogens.
+- "IPC-TM-650 2.3.28.1 arrived in 2011" was wrong. The method is dated June 2004.
 
 ## Corrections (2026-11-25, from an external gap review)
 

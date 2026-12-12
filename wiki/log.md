@@ -389,3 +389,30 @@ Parse recent entries: `grep "^## \[" wiki/log.md | tail -10`
   - the J-STD-001D revision and the laminate scope of IEC 61249-2-21 are flagged
 - `rol1-halides-vs-rohs`: matching fixes to the §2 designator bullets and the IEC note in §3.
 - Not verified: the full normative texts of J-STD-004 (latest revision) and J-STD-001 are still not ingested.
+
+## [2026-12-06] ingest | Does Solder Particle Size Impact the Electrical Reliability of a No-Clean Solder Paste Flux Residue? (Indium, APEX 2016)
+- Indium (Bastow), APEX 2016: theoretical surface area by powder type, salt formation not reduction, no SIR effect of powder size. Details in the review entry below.
+
+## [2026-12-06] ingest | Behavior of Halide-Free Carboxylic Acid Based Flux (Vegunta et al., ECS 2012)
+- ECS 2012 meeting abstract (LSU): CuO + 2RCOOH → Cu(RCOO)₂ + H₂O. Details in the review entry below.
+
+## [2026-12-06] ingest | Effect of Flux Activator in Reflow Process Related Flux Residue on the Climatic Reliability of Surface-Mount Electronic Devices (DTU, 2023)
+- DTU, J. Mater. Sci.: Mater. Electron. 2023 (open access): no-clean residue under 60 °C / 98% RH. Details in the review entry below.
+
+## [2026-12-06] query | Outside review of flux-oxide-removal-vs-prevention
+- Triggered by an outside rewrite of `flux-oxide-removal-vs-prevention` and its source list. Of seven cited sources, three were ingested; the rest added nothing new: Vianco's link was a ScienceDirect Topics page, Indium's "Back to the Basics" is already in the wiki as the MTE note, IEC 61190-1-3 was a catalogue page, and only the abstract of Wakeel et al. 2021 was readable.
+- New sources: `does-solder-particle-size-impact-electrical-reliability-no-clean-flux-residue-indium`, `behavior-of-halide-free-carboxylic-acid-based-flux-ecs-2012`, `effect-of-flux-activator-reflow-flux-residue-climatic-reliability-springer-2023` (raw copies in `raw/`).
+- `flux-oxide-removal-vs-prevention` revised: salt formation (not reduction), the CuO equation and the fate of by-products in residue moved from "unsourced" to sourced; surface-area figures marked as geometric estimates (T4 1.21, T5 1.75); new no-clean residue subsection (PCBCart caveats, DTU humidity results, Indium's null SIR result); "Changes from review" section added. Still unsourced: the SnO equation, abietic acid, halide-release chemistry, reducing atmospheres and nitrogen.
+- Updated `FluxChemistry` (reaction and residue section), `SolderPowderParticleSize` (surface-area method), `ReliabilityTesting` (flux-residue SIR and climatic tests), `IndiumCorporation`.
+- **Contradictions:** resolved the +75% vs. 1.9× Type 5 surface-area conflict in `solder-paste-type-3-vs-type-4-vs-type-5` (both geometric; different assumed size). `back-to-the-basics-flux-mte-solutions-inc`'s "renders it inert" is qualified by the DTU humidity results. Wording difference noted: ECS puts carboxylate salts "on the surface", Indium says they dissolve into the flux.
+- The reviewer's two "unverified" items were already sourced (20 s preheat: SMTA/Intel; 2011 heated halide test: J-STD-004B Am. 1).
+
+## [2026-12-12] query | External fact-check of flux-activity-copper-mirror-corrosion-tests
+- Checked an outside fact-check against IPC's public documents (IPC-TM-650 2.3.32D, 2.6.15C, 2.3.28.1; previews of J-STD-004B Am. 1 and 004D) and a third-party copy of the 1995 J-STD-004. Linked as external references; none ingested.
+- `flux-activity-copper-mirror-corrosion-tests` revised: test tolerances, minor vs. major corrosion defined, halide limits by activity level, SIR limit on the worst-result rule, J-STD-001D organic L1 exception, 004D named as current.
+- `rol0-vs-rol1-flux-designator` and `FluxClassification`: matching fixes. The suggested customer line in section 4B no longer implies a "0" rules out bound halogens.
+- `rol1-halides-vs-rohs`, `IPC` and `overview`: halide limit, test-method date and current revision (004D) brought into line.
+- **Resolved:** "0" = 0.0% (1995) vs. < 0.05% of flux solids (004B Am. 1). Different revisions.
+- **New open conflict:** whether IPC-TM-650 2.3.28.1 catches bound halogens in paste (Warton, cored wire, vs. the 80 °C paste soak and Indium).
+- Reviewer points not adopted: "worst result decides is misleading" (the 1995 text states the rule), the corrosion tolerances (quoted chamber capability, not test conditions), and "J-STD-001D clause unverifiable" (EPTAC quotes it).
+- Not verified: the full 004B, 004C and 004D test tables.

@@ -1,0 +1,228 @@
+{
+  "main": {
+    "id": "ed0c37872d3f4208",
+    "type": "split",
+    "children": [
+      {
+        "id": "fea6bf3ec109a724",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a7dac2044a8eb3f2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/syntheses/defects-by-process-root-causes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "defects-by-process-root-causes"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "66af2aed32ad3ef5",
+    "type": "split",
+    "children": [
+      {
+        "id": "2b1cc42d76d2b5ad",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "da6e3d79ea527ccf",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "75d07bde9f3aa9e9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b37009b13dac8ab2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "5e46a03ac0f9f067",
+    "type": "split",
+    "children": [
+      {
+        "id": "5599eafe95936eeb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0fe4a7b4df4a0a04",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "f1cb2968ae799fb3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "b9ef4f04215af087",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "a5ba95961c78822a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b16ddaa13fbd19e1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "da6e3d79ea527ccf",
+  "lastOpenFiles": [
+    "wiki/syntheses/bga-corner-hip-vs-nwo.md",
+    "wiki/syntheses/flux-oxide-removal-vs-prevention.md.tmp.38972.26ace514ed44",
+    "wiki/concepts/PostReflowDefects.md",
+    "wiki/concepts/IntermetallicCompounds.md",
+    "wiki/concepts/LowTemperatureSolder.md",
+    "wiki/concepts/SolderPasteJetting.md",
+    "wiki/concepts/SolderPasteRheology.md",
+    "wiki/concepts/WettingBehavior.md",
+    "wiki/concepts/ReflowSoldering.md",
+    "raw/43-thesolderpasteprintingprocess-criticalparameters-defectscenarios-specifications-andcostreduction-.md",
+    "raw/2025-pfas-regulations-a-year-of-rapid-change-in-europe.md",
+    "~$Solder Paste Field Cases.tmp",
+    "Untitled.canvas",
+    "wiki/concepts/PickAndPlace.md",
+    "wiki/syntheses/0201-tombstoning-diagnosis.md",
+    "wiki/entities/JEDEC.md",
+    "wiki/entities/iNEMI.md",
+    "wiki/concepts/FluxChemistry.md",
+    "Solder Paste Field Cases (3).pptx",
+    "deck/solder-paste-field-cases/project/slides/f-lead.html",
+    "deck/solder-paste-field-cases/project/slides/f-lead.html.tmp.41340.b7405ea11860",
+    "deck/solder-paste-field-cases/project/slides/f-indium.html",
+    "deck/solder-paste-field-cases/project/slides/f-indium.html.tmp.41340.08844ee30e85",
+    "deck/solder-paste-field-cases/project/slides/f-hip.html",
+    "deck/solder-paste-field-cases/project/slides/f-hip.html.tmp.41340.3f05d6afdc95",
+    "deck/solder-paste-field-cases/project/slides/f-hotspot.html",
+    "wiki/syntheses/qfp-bridging-shift-drift.md",
+    "wiki/syntheses/snbi-laptop-not-drop-in.md",
+    "wiki/concepts/HybridSolderJoints.md",
+    "wiki/entities/Intel.md",
+    "wiki/sources/low-temperature-solder-paste-a-practical-sn-bi-guide-jlcpcb.md",
+    "wiki/sources/the-effect-of-thermal-cycling-profile-on-thermal-fatigue-performance-hybrid-homogeneous-resin-reinforced-lts-inemi.md",
+    "wiki/sources/properties-of-mixing-sac-solder-alloys-with-bismuth-containing-solder-alloys-for-a-low-reflow-temperature-process.md",
+    "wiki/sources/drop-shock-behavior-of-low-temperature-solder-bga.md",
+    "wiki/sources/sn-bi-low-temperature-homogeneous-solder-joint-microstructure-reliability-and-failure-mechanism.md",
+    "raw/the-effect-of-thermal-cycling-profile-on-thermal-fatigue-performance-hybrid-homogeneous-resin-reinforced-lts-inemi.md",
+    "raw/properties-of-mixing-sac-solder-alloys-with-bismuth-containing-solder-alloys-for-a-low-reflow-temperature-process.md"
+  ]
+}

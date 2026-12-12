@@ -3,7 +3,7 @@ title: "Does ROL1 Mean Non-RoHS? Halides vs. RoHS Restricted Substances"
 type: synthesis
 tags: [rohs, flux, j-std-004, halide, halogen-free, compliance, customer-case]
 sources: [back-to-the-basics-flux-mte-solutions-inc, flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac, j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder, differences-between-lead-free-and-leaded-solder-paste-in-smt-manufacturing, kester-sac305]
-last_updated: 2026-11-25
+last_updated: 2026-12-12
 ---
 
 # Does ROL1 Mean Non-RoHS? Halides vs. RoHS Restricted Substances
@@ -36,7 +36,7 @@ PBB and PBDE contain bromine, which may be the source of the confusion, but they
 ROL1 is an **IPC J-STD-004 flux classification** ([[FluxClassification]], [[rol0-vs-rol1-flux-designator]]):
 - **RO**: rosin-based.
 - **L**: low activity, rated by copper mirror, halide content, corrosion and SIR tests ([[flux-activity-copper-mirror-corrosion-tests]]). These tests rate the risk from the residue, not how well the flux solders.
-- **1**: halide above the 0-grade limit, but under 0.5% by weight. That 0.5% band is for L1 only. The **0** grade means halide below the 0-grade limit, which isn't necessarily zero: the sources give < 0.05% or 0.0% ([[rol0-vs-rol1-flux-designator]]).
+- **1**: halide above the 0-grade limit, but under 0.5% by weight of flux solids. That 0.5% band is for L1 only. The **0** grade means halide below the 0-grade limit, which isn't necessarily zero: it's < 0.05% of flux solids in J-STD-004B Amendment 1 (2011). The 1995 original said 0.0% ([[rol0-vs-rol1-flux-designator]]).
 
 So the compliance team is half right: ROL1 does mean the flux contains halide. Strictly, the "1" says that, not the "L". But J-STD-004 classifies the flux by composition, residue activity and halide content. It isn't a legal compliance status, and halide content is not a RoHS criterion.
 
@@ -89,6 +89,8 @@ The reply confirms only what can be shown on paper: the flux code is defined by 
 > "RoHS compliance comes from the lead-free alloy, not from halogen-free status. Attached is our RoHS Declaration of Conformity for [part number]; we can also provide a REACH declaration. If you also need halogen-free, which standard are you working to? We can send measured chlorine and bromine data for [halogen-free product] against it. If it isn't a requirement, your current paste already meets RoHS."
 
 ## Contradictions
+
+- **Resolved 2026-12-12:** the 0-grade limit in §2. 0.0% and < 0.05% come from different J-STD-004 revisions.
 
 - **Corrected 2026-11-25 (external gap review):**
   - §2 said the 0 grade means "none detected"; it now means below the 0-grade limit.
