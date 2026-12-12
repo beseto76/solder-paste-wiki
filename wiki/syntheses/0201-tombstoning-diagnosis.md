@@ -3,7 +3,7 @@ title: "Diagnosing 0201 Tombstoning: Volume Balance, Heating Balance, and a Conf
 type: synthesis
 tags: [tombstoning, 0201, nsmd, smd, spi, reflow, customer-case, troubleshooting]
 sources: [43-thesolderpasteprintingprocess-criticalparameters-defectscenarios-specifications-andcostreduction-, e39-s05-03-timothy-o-neil-pdf, solder-paste-sierra-circuits, solder-paste-working-with-fine-pitch-components-and-their-application-aivon-pcb]
-last_updated: 2026-10-05
+last_updated: 2026-12-12
 ---
 
 # Diagnosing 0201 Tombstoning: Volume Balance, Heating Balance, and a Confounded Change
@@ -73,7 +73,7 @@ The low rate makes it harder. At ~1 in 500, about 5,000 0201 **placements** per 
 
 ## Contradictions and open points
 
-- [[PostReflowDefects]] describes tombstoning as caused by volume difference between pads. [[43-thesolderpasteprintingprocess-criticalparameters-defectscenarios-specifications-andcostreduction-]] found that in its dataset, tombstoning was **not** well explained by volume, and attributed it to component and lead issues. These are compatible with this page: volume imbalance is one input, and heating imbalance is another. Neither source covers 0201s.
+- [[PostReflowDefects]] describes tombstoning as caused by volume difference between pads. [[43-thesolderpasteprintingprocess-criticalparameters-defectscenarios-specifications-andcostreduction-]] links tombstoning to the pad-to-pad **difference** in volume (only ten tombstoned parts), yet concludes that most tombstones and opens were **not** due to "inappropriate" volume. *(Corrected 2026-12-12: this line said the paper blamed component and lead issues for tombstoning. It says that about **opens**.)* These are compatible with this page: volume imbalance is one input, and heating imbalance is another. Neither source covers 0201s.
 - The ~5,000-placements-per-leg figure is a rough Poisson estimate, not from a source.
 
 ## Related

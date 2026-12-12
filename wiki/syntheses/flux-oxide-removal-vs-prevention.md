@@ -3,7 +3,7 @@ title: "Flux: Removing Existing Oxide vs. Preventing New Oxide"
 type: synthesis
 tags: [flux, oxide, activators, wetting, reflow, chemistry, residue]
 sources: [back-to-the-basics-flux-mte-solutions-inc, differences-between-water-soluble-and-no-clean-solder-paste, rehology-wetting-characterizations-flux-smta-pdf, what-is-solder-paste-koki-company-limited, how-to-select-solder-paste-flux-pcbcart, how-to-choose-the-best-flux-for-soldering-electronics-jlcpcb, e39-s05-03-timothy-o-neil-pdf, solder-paste-type-3-vs-type-4-vs-type-5, does-solder-particle-size-impact-electrical-reliability-no-clean-flux-residue-indium, behavior-of-halide-free-carboxylic-acid-based-flux-ecs-2012, effect-of-flux-activator-reflow-flux-residue-climatic-reliability-springer-2023, optimizing-type-7-solder-paste-formulation-and-compatibility-with-assembly-technology-for-sub-75um-s]
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
 # Flux: Removing Existing Oxide vs. Preventing New Oxide
@@ -25,7 +25,7 @@ last_updated: 2026-12-06
 - **Failure modes come from the flux being used up:**
   - At SAC305's 240–250 °C peaks, flux that burns off early causes poor wetting and graping ([[FluxChemistry]]).
   - **Head-and-Pillow**: warped-BGA corner balls touch the paste late, after the paste has lost oxide-removal capacity ([[rehology-wetting-characterizations-flux-smta-pdf]], [[WettingBehavior]]).
-  - A 20 s paste preheat delay raised wetting time 50% and cut wetting force ~10%, because low-boiling flux components evaporated and oxide removal became less efficient. Reflowing the ball twice cut wetting force only ~6%. Flux depletion mattered more than extra oxide on the ball ([[rehology-wetting-characterizations-flux-smta-pdf]]).
+  - A 20 s paste preheat delay raised wetting time 50%, because low-boiling flux components evaporated and oxide removal became less efficient. Reflowing the ball twice showed no clear trend in wetting time. The authors conclude that paste aging matters more than ball aging ([[rehology-wetting-characterizations-flux-smta-pdf]]). *Corrected 2026-12-12: this bullet also set a ~10% force loss from the delay against ~6% from the ball. The 10% included the ball's 6%; the delay alone was about 5%, so force doesn't separate the two.*
 
 ## 3. The chemistry
 

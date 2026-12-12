@@ -3,7 +3,7 @@ title: "Solder Wetting Behavior"
 type: concept
 tags: [wetting, wetting-balance, flux-activity, oxidation]
 sources: [rehology-wetting-characterizations-flux-smta-pdf]
-last_updated: 2026-08-14
+last_updated: 2026-12-12
 ---
 
 # Solder Wetting Behavior
@@ -13,9 +13,10 @@ How well molten solder spreads on and bonds to a metal surface, driven by flux a
 
 ## Key Aspects
 - The classic isothermal wetting balance (coupon dipped in a molten solder pot) cannot test solder paste directly, since paste is a solder+flux mixture rather than pure solder; paste/solder-ball wetting requires a balance capable of running an actual reflow temperature profile.
-- **Paste aging reduces wettability** far more than solder-ball reflow/aging does: in one comparison, 2 reflow cycles of the solder ball itself dropped wetting force only ~6%, while a 20 s paste pre-heat delay dropped force ~10% and increased wetting time 50% (from flux volatiles evaporating and raising paste viscosity, reducing oxide-removal efficiency).
+- **Paste aging reduces wettability more than solder-ball aging does** (the Intel authors' conclusion). The size of the effect depends on the paste: after 5 s of pre-heat, one paste lost about an order of magnitude of wetting force, while another barely changed after 30 s. In a separate test, a 20 s pre-heat at 232 °C raised wetting time 50%, because flux volatiles evaporated, paste viscosity rose and oxide removal became less efficient.
+  - *Corrected 2026-12-12:* this bullet used to compare a ~10% force loss from the delay with ~6% from reflowing the ball twice. The 10% already included the ball's 6%. The delay alone cut force about 5%, so the two effects on **force** are similar; the difference is in wetting **time** ([[rehology-wetting-characterizations-flux-smta-pdf]], Table 6).
 - **Head-and-Pillow (HnP) defect**: package/socket warpage during reflow delays contact between edge/corner solder balls and the paste until center balls have already collapsed — by then the paste's oxide-removal capacity has degraded (simulated in testing via paste pre-heat time before the wetting measurement), producing poor, non-coalesced joints at the edges/corners. Wetting-balance ranking of candidate pastes under simulated pre-heat delay predicted their real production HnP defect rates.
-- **Non-Wet Open (NWO) defect**: package-corner-localized; caused by warpage plus *preferential adhesion of paste to the solder ball over the land pad*, causing the paste to lift entirely off the pad during reflow (no IMC forms on the pad). Counterintuitively, deliberately increasing solder-ball surface oxide via pre-bake (175 °C/24h or 200 °C/1h) reduced this preferential adhesion and eliminated NWO defects in production validation (0% vs. 10% baseline), despite only a slight wetting-force reduction from the added oxide.
+- **Non-Wet Open (NWO) defect**: package-corner-localized; caused by warpage plus *preferential adhesion of paste to the solder ball over the land pad*, causing the paste to lift entirely off the pad during reflow (no IMC forms on the pad). Counterintuitively, deliberately increasing solder-ball surface oxide via pre-bake (175 °C/24h or 200 °C/1h) reduced this preferential adhesion and eliminated NWO defects in an SMT validation run (none in 50 units, vs. a 10% rate for unbaked balls; one ball supplier), despite only a slight wetting-force reduction from the added oxide. This is an experiment that explains the mechanism, not a recommended production fix.
 - Wetting-balance testing of production pastes correlated directly with real SMT yield: the paste with the best combined wetting force/time profile after baking also had the fewest NWO defects on the line.
 
 ## Connections

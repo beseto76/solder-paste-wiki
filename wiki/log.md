@@ -416,3 +416,15 @@ Parse recent entries: `grep "^## \[" wiki/log.md | tail -10`
 - **New open conflict:** whether IPC-TM-650 2.3.28.1 catches bound halogens in paste (Warton, cored wire, vs. the 80 °C paste soak and Indium).
 - Reviewer points not adopted: "worst result decides is misleading" (the 1995 text states the rule), the corrosion tolerances (quoted chamber capability, not test conditions), and "J-STD-001D clause unverifiable" (EPTAC quotes it).
 - Not verified: the full 004B, 004C and 004D test tables.
+
+## [2026-12-12] query | External fact-check of defects-by-process-root-causes
+- Checked an outside fact-check against the raw sources and three NASA/JPL documents (linked or named as external; none ingested).
+- `defects-by-process-root-causes` revised: four types of cause, paste vs. other causes in every table, evidence limits on single-study figures, tack and slump at placement, rows for graping, voiding, dewetting and electrochemical migration, and in-service failures split out.
+- **Errors found and corrected (neither raised by the reviewer):**
+  - Lead-free "15-30% higher failure rate" is from **impact tests**, not thermal cycling. The source page's quote had dropped those words.
+  - Paste delay "~10%" vs. ball reflow "~6%" wetting-force loss: the 10% included the 6%. Fixed in the Intel source page, `WettingBehavior`, `bga-corner-hip-vs-nwo`, `flux-oxide-removal-vs-prevention` and `overview`.
+  - `0201-tombstoning-diagnosis` said Huang et al. blamed component and lead issues for tombstoning; the paper says that about opens.
+- `PostReflowDefects` (informal estimates; ten-part tombstoning sample) and `PickAndPlace` (tack; feeder claim has no data) updated to match.
+- Reviewer points not adopted: "unsupported" or "unverifiable" verdicts on figures the raw sources confirm (70% bridging, first two boards, 0.01 mm SPI offset, NSMD volume, 20 s pre-heat, NWO 0 in 50 vs. 10%); the replacement text; calculators, ROI model and property matrix.
+- NASA check: Ghaffarian's IPC-9701A comments support "better or worse depending on package and cycle". The 2008 JPL/Celestica paper and the 2025 HALT guide don't rank lead-free against tin-lead.
+- Still unsourced: dewetting, slump during placement, placement force, paste-to-paste voiding comparison.
