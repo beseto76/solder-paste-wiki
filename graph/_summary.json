@@ -1,0 +1,41 @@
+{
+  "hubs": [
+    [
+      "SolderPaste",
+      26
+    ],
+    [
+      "StencilPrinting",
+      22
+    ],
+    [
+      "PostReflowDefects",
+      18
+    ],
+    [
+      "rehology-wetting-characterizations-flux-smta-pdf",
+      18
+    ],
+    [
+      "43-thesolderpasteprintingprocess-criticalparameters-defectscenarios-specifications-andcostreduction-",
+      16
+    ],
+    [
+      "ipc-smt-paste-printing-process-ipc-610-common-smt-paste-printing-defects-and-trouble-shoots",
+      15
+    ],
+    [
+      "IntermetallicCompounds",
+      13
+    ],
+    [
+      "SolderPasteInspection",
+      12
+    ]
+  ],
+  "by_type": {
+    "concept": 11,
+    "source": 7,
+    "synthesis": 2
+  }
+}

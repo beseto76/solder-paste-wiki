@@ -2,8 +2,8 @@
 title: "Indium Corporation"
 type: entity
 tags: [company, material-supplier, solder-paste-manufacturer]
-sources: [solder-paste-storage-handling-best-practices-indium-corporation, indium-corporations-new-type-6-jetting-solder-paste-hits-market, optimizing-type-7-solder-paste-formulation-and-compatibility-with-assembly-technology-for-sub-75um-s, what-a-j-std-004-classification-of-or-means-and-what-it-doesn-t-mean, solder-powder-types-3-4-5-6-7-indium-corporation, back-to-the-basics-flux-mte-solutions-inc]
-last_updated: 2026-09-19
+sources: [solder-paste-storage-handling-best-practices-indium-corporation, indium-corporations-new-type-6-jetting-solder-paste-hits-market, optimizing-type-7-solder-paste-formulation-and-compatibility-with-assembly-technology-for-sub-75um-s, what-a-j-std-004-classification-of-or-means-and-what-it-doesn-t-mean, solder-powder-types-3-4-5-6-7-indium-corporation, back-to-the-basics-flux-mte-solutions-inc, does-solder-particle-size-impact-electrical-reliability-no-clean-flux-residue-indium]
+last_updated: 2026-12-06
 ---
 
 # Indium Corporation
@@ -18,6 +18,7 @@ A solder-materials manufacturer (Clinton, NY, USA) producing solder paste, alloy
 - **PicoShot NC-6M** (added 2026-09-19): no-clean, halogen-free Type 6 SAC305 jetting paste co-developed with [[Mycronic]] and compatible with Indium8.9HF; follows Type 5 PicoShot (no-clean and water-wash) — see [[indium-corporations-new-type-6-jetting-solder-paste-hits-market]] and [[SolderPasteJetting]].
 - **Type 7 / SiP research**: Evan Griffith's paper on Type 7 paste at 60–90 µm apertures, ULR and semi-aqueous-cleanable flux, laser-cut vs. electroform stencils ([[optimizing-type-7-solder-paste-formulation-and-compatibility-with-assembly-technology-for-sub-75um-s]]).
 - **Standards commentary**: blog posts on J-STD-004 "OR" classification and on the state of IPC powder-type definitions ([[what-a-j-std-004-classification-of-or-means-and-what-it-doesn-t-mean]], [[solder-powder-types-3-4-5-6-7-indium-corporation]]); technical content for [[back-to-the-basics-flux-mte-solutions-inc]].
+- **Flux residue vs. powder size** (added 2026-12-06): Eric Bastow's APEX 2016 paper gives theoretical surface-area ratios by powder type, explains that activators dissolve oxide rather than reduce it, and finds no measurable SIR effect of particle size for ROL0 or ROL1 paste ([[does-solder-particle-size-impact-electrical-reliability-no-clean-flux-residue-indium]]).
 - Company profile (per press release): founded 1934; solders, fluxes, brazes, thermal interface materials, sputtering targets, indium/gallium/germanium/tin metals, NanoFoil; factories in China, Germany, India, Malaysia, Singapore, South Korea, UK and US.
 
 ## Connections
@@ -29,3 +30,4 @@ A solder-materials manufacturer (Clinton, NY, USA) producing solder paste, alloy
 
 ## Sources
 - [[solder-paste-storage-handling-best-practices-indium-corporation]] — storage, conditioning, pot-life, and shelf-life best practices.
+- [[does-solder-particle-size-impact-electrical-reliability-no-clean-flux-residue-indium]] — surface area, flux–oxide reaction, residue SIR vs. powder size.

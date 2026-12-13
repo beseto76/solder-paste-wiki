@@ -26,6 +26,6 @@ A short FCT Solder blog post (10 Jan 2018) explaining why to move from Type 3 to
 - [[e39-s05-03-timothy-o-neil-pdf]] — controlled DOE on the same T4/T5 comparison.
 
 ## Contradictions
-- Surface area: this source says T5 has ~75% more than T3, whereas [[optimizing-type-7-solder-paste-formulation-and-compatibility-with-assembly-technology-for-sub-75um-s]] tabulates 1.9× (i.e. +90%); T4 is +20% in both. The values differ by how mean particle size is taken; not resolved.
+- Surface area: this source says T5 has ~75% more than T3, whereas [[optimizing-type-7-solder-paste-formulation-and-compatibility-with-assembly-technology-for-sub-75um-s]] tabulates 1.9× (i.e. +90%); T4 is +20% in both. The values differ by how mean particle size is taken. *Resolved 2026-12-06:* [[does-solder-particle-size-impact-electrical-reliability-no-clean-flux-residue-indium]] shows the method (range midpoints, giving T4 1.21 and T5 1.75), which matches this source; the Type 7 paper's 1.9× uses an unstated, smaller effective size. Both are geometric estimates.
 - Its finding that the T4→T5 advantage shrinks at small area ratios matches [[e39-s05-03-timothy-o-neil-pdf]]'s caution that the benefit is marginal.
 - Component guidance (T3 down to 0402) differs from [[solder-paste-type-3-vs-type-4-vs-type-5-pcbcart]]'s pitch-based rule (T3 ≥0.65 mm pitch); the two use different criteria (package size vs. pitch).

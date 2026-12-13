@@ -357,3 +357,74 @@ Parse recent entries: `grep "^## \[" wiki/log.md | tail -10`
 - Added section 4 to `wiki/syntheses/snbi-laptop-not-drop-in.md`: (a) non-collapsing SAC ball → head-in-pillow/NWO and the paste-volume floor and ceiling; (b) CPU hot spot at 95 °C = 0.89 homologous → creep, Bi coarsening, creep-fatigue; (c) indium has a window (~1.5%), not "more is better"; (d) SnPb terminations + Bi → ~95 °C ternary eutectic.
 - **Correction:** the page said drop and flex were "the real risks, not power cycling." Revised: cycling is covered by iNEMI data, but sustained high-temperature dwell (creep) near the CPU is a separate, untested risk. Recommendations now include a long hot-dwell qualification.
 - Flagged as unsourced: homologous-temperature figures (calculated), creep onset ~0.5 Tm, heatsink clamp load, grain-boundary segregation of the ternary, corner overprint/step-stencil advice. New gaps: no SnBi creep data; no In melting-point-depression figure.
+
+## [2026-11-21] query | Flux designator coaching session (ORL0, activity level, halides)
+- Updated `wiki/syntheses/orl0-not-water-washable.md`: volatile vs. non-volatile portion; OR assigned by elimination when rosin/resin is small; class set on the flux as supplied, not the post-reflow residue; why water-soluble residue *can* vs. *must* come off, and why it has no rosin; the QE aqueous-wash email variant.
+- Updated `wiki/syntheses/flux-activity-copper-mirror-corrosion-tests.md`: the activity letter is earned by test results, not recipe; use "activity level," not "activator level."
+- Updated `wiki/syntheses/rol0-vs-rol1-flux-designator.md`: halogen vs. halide; why the heated method (004B Am. 1, 2011) catches bound halogens; 004A (2004) row added; scenario A (J-STD-001 CM switching to ORL1) and scenario B (2005 competitor ROL0 = J-STD-004A, before the heated method).
+- Updated `FluxClassification` and `FluxChemistry` with matching short notes.
+- **Corrections:** (1) `flux-oxide-removal-vs-prevention` called water-soluble activators "strong organic acids" (per JLCPCB); now "organic acids and amine compounds," with a customer-wording note. (2) `orl0-not-water-washable` said every no-clean residue seals in its activators; that only holds where there's enough rosin/resin, and low-residue OR no-cleans have little. (3) `rol0-vs-rol1-flux-designator` called 004B "current"; now "latest covered by an ingested source (2020)."
+- Flagged as unsourced: which constituent dominates a given low-residue paste, castor-oil thixotropes' water repellency, hygroscopic residue, the no-rosin-layer reliance on activator decomposition (inference), and the cost-of-ownership framing.
+
+## [2026-11-21] query | Field-case coaching, part 2 (area ratio, paste handling, HiP/NWO, halogen-free vs. RoHS)
+- `bga-area-ratio-powder-type-stencil` section 4: 0.25 mm / 0.4 mm-pitch / 0.1 mm case (AR 0.625). Type 3 passes five-ball and fails six-ball; the web shrinks from 150 to 136 um if the aperture is enlarged (bridging); a 0.08 mm step-down gives 0.78; powder and area ratio are linked; T4->T5 gains don't keep scaling.
+- `cold-paste-condensation-solder-balling` section 6: what sets warm-up time; a re-refrigerated jar's full cycle (what escapes, what gets in); "why now?" checks (shipment, opening condition, lot/CoA, fridge log, humidity) before blaming the customer.
+- New `wiki/syntheses/bga-corner-hip-vs-nwo.md`: signatures, mechanisms (warpage + paste activity / paste-ball adhesion), what to ask for. Added to index; linked from `PostReflowDefects` and `WettingBehavior`.
+- `rol1-halides-vs-rohs` section 5: halogen-free buyer variant, precise PBB/PBDE wording, what to send (RoHS DoC, material declaration, REACH), how to handle the halogen-free request. `RoHS` concept got a one-line overlap note.
+- **Corrections:** (1) `rol1-halides-vs-rohs` reply template offered "[ROL0 / halogen-free product]", which implied ROL0 = halogen-free; fixed. (2) Session answers, not wiki pages: "enlarge the aperture" was given without the 0.4 mm-pitch bridging limit, and the ball rule and area ratio were first treated as separate problems. Both are corrected in the synthesis.
+- Flagged as unsourced: the PBDE bromine-fraction calculation, RoHS document names, medical-device exemptions, the headspace-condensation mechanism, step-stencil clearance, and warpage measurement.
+
+## [2026-11-25] lint | External gap review of ROL0 vs. ROL1 content
+- Reviewed `rol0-vs-rol1-gap-summary.md` (an outside review of a ROL0/ROL1 transcript) against `rol0-vs-rol1-flux-designator` and `rol1-halides-vs-rohs`. Most gaps map to the first page. Several wording items ("ten times the room", "strong cleaners", "surface insulation data", "seals most of it") appear only in the transcript, not in the wiki.
+- `rol0-vs-rol1-flux-designator` corrections:
+  - "0" changed from "none detected" to "below the 0-grade limit"
+  - ROL0/ROL1 are the same code fields, not the same formulation
+  - the activity tests rate residue risk, not soldering performance
+  - migration needs voltage bias
+  - rosin encapsulation is qualified
+  - the medical claim is flagged
+  - ROL0 isn't automatically more reliable, and no-clean isn't halide-free
+  - a ROL0 alternative is a qualification candidate; deviation and engineering change are separate routes
+  - the Nexus example is attributed to the source, which doesn't say the formulation was unchanged
+  - the J-STD-001D revision and the laminate scope of IEC 61249-2-21 are flagged
+- `rol1-halides-vs-rohs`: matching fixes to the §2 designator bullets and the IEC note in §3.
+- Not verified: the full normative texts of J-STD-004 (latest revision) and J-STD-001 are still not ingested.
+
+## [2026-12-06] ingest | Does Solder Particle Size Impact the Electrical Reliability of a No-Clean Solder Paste Flux Residue? (Indium, APEX 2016)
+- Indium (Bastow), APEX 2016: theoretical surface area by powder type, salt formation not reduction, no SIR effect of powder size. Details in the review entry below.
+
+## [2026-12-06] ingest | Behavior of Halide-Free Carboxylic Acid Based Flux (Vegunta et al., ECS 2012)
+- ECS 2012 meeting abstract (LSU): CuO + 2RCOOH → Cu(RCOO)₂ + H₂O. Details in the review entry below.
+
+## [2026-12-06] ingest | Effect of Flux Activator in Reflow Process Related Flux Residue on the Climatic Reliability of Surface-Mount Electronic Devices (DTU, 2023)
+- DTU, J. Mater. Sci.: Mater. Electron. 2023 (open access): no-clean residue under 60 °C / 98% RH. Details in the review entry below.
+
+## [2026-12-06] query | Outside review of flux-oxide-removal-vs-prevention
+- Triggered by an outside rewrite of `flux-oxide-removal-vs-prevention` and its source list. Of seven cited sources, three were ingested; the rest added nothing new: Vianco's link was a ScienceDirect Topics page, Indium's "Back to the Basics" is already in the wiki as the MTE note, IEC 61190-1-3 was a catalogue page, and only the abstract of Wakeel et al. 2021 was readable.
+- New sources: `does-solder-particle-size-impact-electrical-reliability-no-clean-flux-residue-indium`, `behavior-of-halide-free-carboxylic-acid-based-flux-ecs-2012`, `effect-of-flux-activator-reflow-flux-residue-climatic-reliability-springer-2023` (raw copies in `raw/`).
+- `flux-oxide-removal-vs-prevention` revised: salt formation (not reduction), the CuO equation and the fate of by-products in residue moved from "unsourced" to sourced; surface-area figures marked as geometric estimates (T4 1.21, T5 1.75); new no-clean residue subsection (PCBCart caveats, DTU humidity results, Indium's null SIR result); "Changes from review" section added. Still unsourced: the SnO equation, abietic acid, halide-release chemistry, reducing atmospheres and nitrogen.
+- Updated `FluxChemistry` (reaction and residue section), `SolderPowderParticleSize` (surface-area method), `ReliabilityTesting` (flux-residue SIR and climatic tests), `IndiumCorporation`.
+- **Contradictions:** resolved the +75% vs. 1.9× Type 5 surface-area conflict in `solder-paste-type-3-vs-type-4-vs-type-5` (both geometric; different assumed size). `back-to-the-basics-flux-mte-solutions-inc`'s "renders it inert" is qualified by the DTU humidity results. Wording difference noted: ECS puts carboxylate salts "on the surface", Indium says they dissolve into the flux.
+- The reviewer's two "unverified" items were already sourced (20 s preheat: SMTA/Intel; 2011 heated halide test: J-STD-004B Am. 1).
+
+## [2026-12-12] query | External fact-check of flux-activity-copper-mirror-corrosion-tests
+- Checked an outside fact-check against IPC's public documents (IPC-TM-650 2.3.32D, 2.6.15C, 2.3.28.1; previews of J-STD-004B Am. 1 and 004D) and a third-party copy of the 1995 J-STD-004. Linked as external references; none ingested.
+- `flux-activity-copper-mirror-corrosion-tests` revised: test tolerances, minor vs. major corrosion defined, halide limits by activity level, SIR limit on the worst-result rule, J-STD-001D organic L1 exception, 004D named as current.
+- `rol0-vs-rol1-flux-designator` and `FluxClassification`: matching fixes. The suggested customer line in section 4B no longer implies a "0" rules out bound halogens.
+- `rol1-halides-vs-rohs`, `IPC` and `overview`: halide limit, test-method date and current revision (004D) brought into line.
+- **Resolved:** "0" = 0.0% (1995) vs. < 0.05% of flux solids (004B Am. 1). Different revisions.
+- **New open conflict:** whether IPC-TM-650 2.3.28.1 catches bound halogens in paste (Warton, cored wire, vs. the 80 °C paste soak and Indium).
+- Reviewer points not adopted: "worst result decides is misleading" (the 1995 text states the rule), the corrosion tolerances (quoted chamber capability, not test conditions), and "J-STD-001D clause unverifiable" (EPTAC quotes it).
+- Not verified: the full 004B, 004C and 004D test tables.
+
+## [2026-12-12] query | External fact-check of defects-by-process-root-causes
+- Checked an outside fact-check against the raw sources and three NASA/JPL documents (linked or named as external; none ingested).
+- `defects-by-process-root-causes` revised: four types of cause, paste vs. other causes in every table, evidence limits on single-study figures, tack and slump at placement, rows for graping, voiding, dewetting and electrochemical migration, and in-service failures split out.
+- **Errors found and corrected (neither raised by the reviewer):**
+  - Lead-free "15-30% higher failure rate" is from **impact tests**, not thermal cycling. The source page's quote had dropped those words.
+  - Paste delay "~10%" vs. ball reflow "~6%" wetting-force loss: the 10% included the 6%. Fixed in the Intel source page, `WettingBehavior`, `bga-corner-hip-vs-nwo`, `flux-oxide-removal-vs-prevention` and `overview`.
+  - `0201-tombstoning-diagnosis` said Huang et al. blamed component and lead issues for tombstoning; the paper says that about opens.
+- `PostReflowDefects` (informal estimates; ten-part tombstoning sample) and `PickAndPlace` (tack; feeder claim has no data) updated to match.
+- Reviewer points not adopted: "unsupported" or "unverifiable" verdicts on figures the raw sources confirm (70% bridging, first two boards, 0.01 mm SPI offset, NSMD volume, 20 s pre-heat, NWO 0 in 50 vs. 10%); the replacement text; calculators, ROI model and property matrix.
+- NASA check: Ghaffarian's IPC-9701A comments support "better or worse depending on package and cycle". The 2008 JPL/Celestica paper and the 2025 HALT guide don't rank lead-free against tin-lead.
+- Still unsourced: dewetting, slump during placement, placement force, paste-to-paste voiding comparison.

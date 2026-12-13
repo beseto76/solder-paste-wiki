@@ -20,18 +20,18 @@ A PCB-fab vendor blog post (PCBMASTER, author Jack Wang) comparing lead-free (SA
 - FAQ answer states Type 3 and Type 4 particle sizes are the recommended/most widely available solder paste types for SMT generally (not specific to lead-free vs. leaded).
 
 ## Key Quotes
-> "Lead-free solder joints, particularly those using SAC solder alloy, exhibit 25-35% greater tensile and shear strength compared to traditional leaded solder joints... typical lead free solder joints typically have a 15-30% higher failure rate compared to their leaded counterparts." — Mechanical Properties of Solder Joints
+> "Lead-free solder joints, particularly those using SAC solder alloy, exhibit 25-35% greater tensile and shear strength compared to traditional leaded solder joints. [...] standardized impact tests have shown that typical lead free solder joints typically have a 15-30% higher failure rate compared to their leaded counterparts." — Mechanical Properties of Solder Joints *(corrected 2026-12-12: the earlier excerpt dropped "standardized impact tests", so the figure got misread as a thermal-cycling result)*
 
 > "Lead-free solder exhibits higher surface tension compared to leaded solder, which can affect its ability to create reliable connections." — Surface Tension and Wettability
 
 ## Connections
 - [[SolderPaste]] — alloy composition (SAC vs. Sn-Pb) as a core formulation choice; leaded-paste context already noted from the operator-training source.
-- [[IntermetallicCompounds]] — thicker/more brittle IMC layers cited as the mechanism behind lead-free's higher post-cycling failure rate.
+- [[IntermetallicCompounds]] — thicker/more brittle IMC layers cited as the mechanism behind lead-free's brittleness and higher impact-test failure rate.
 - [[WettingBehavior]] — higher surface tension / reduced wettability of lead-free solder vs. leaded.
 - [[SolderPowderParticleSize]] — FAQ's Type 3/4 recommendation for general SMT use.
 - [[RoHS]] — the regulatory driver for lead-free adoption discussed at length here.
 - [[kester-sac305]] — SAC305's exact composition here (96.5/3/0.5) matches the Kester technical data sheet's specification.
 
 ## Contradictions
-- This source frames lead-free's higher failure rate (15–30%) and brittleness as a general downside of the alloy family, in some tension with [[e39-s05-03-timothy-o-neil-pdf]] and [[crystals-11-00733-pdf]], which treat SAC/Sn-Bi reliability as an engineering variable to be optimized (mesh size, epoxy reinforcement) rather than an inherent flaw — not a factual contradiction, but a framing difference worth noting: this is a vendor-blog overview, not a peer-reviewed reliability study, and cites no primary source for the 15–30%/25–35% figures.
+- This source frames lead-free's higher failure rate (15–30%) and brittleness as a general downside of the alloy family, in some tension with [[e39-s05-03-timothy-o-neil-pdf]] and [[crystals-11-00733-pdf]], which treat SAC/Sn-Bi reliability as an engineering variable to be optimized (mesh size, epoxy reinforcement) rather than an inherent flaw — not a factual contradiction, but a framing difference worth noting: this is a vendor-blog overview, not a peer-reviewed reliability study, and cites no primary source for the 15–30% (impact tests) or 25–35% (strength) figures. On thermal cycling, NASA/JPL data shows lead-free can be better or worse than tin-lead depending on package and cycle (see [[defects-by-process-root-causes]], section 5).
 - No direct numeric contradiction with [[kester-sac305]] on melting point: this source's 217–221 °C lead-free range is consistent with Kester's SAC305 TDS figure of 217–219 °C.
