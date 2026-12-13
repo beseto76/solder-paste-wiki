@@ -3,7 +3,7 @@ title: "Flux: Removing Existing Oxide vs. Preventing New Oxide"
 type: synthesis
 tags: [flux, oxide, activators, wetting, reflow, chemistry, residue]
 sources: [back-to-the-basics-flux-mte-solutions-inc, differences-between-water-soluble-and-no-clean-solder-paste, rehology-wetting-characterizations-flux-smta-pdf, what-is-solder-paste-koki-company-limited, how-to-select-solder-paste-flux-pcbcart, how-to-choose-the-best-flux-for-soldering-electronics-jlcpcb, e39-s05-03-timothy-o-neil-pdf, solder-paste-type-3-vs-type-4-vs-type-5, does-solder-particle-size-impact-electrical-reliability-no-clean-flux-residue-indium, behavior-of-halide-free-carboxylic-acid-based-flux-ecs-2012, effect-of-flux-activator-reflow-flux-residue-climatic-reliability-springer-2023, optimizing-type-7-solder-paste-formulation-and-compatibility-with-assembly-technology-for-sub-75um-s]
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 # Flux: Removing Existing Oxide vs. Preventing New Oxide
@@ -37,7 +37,7 @@ last_updated: 2026-12-12
   - for a carboxylic acid on copper oxide: **CuO + 2RCOOH → Cu(RCOO)₂ + H₂O**, giving a copper carboxylate salt ([[behavior-of-halide-free-carboxylic-acid-based-flux-ecs-2012]], a two-page meeting abstract)
 - **Where the products go:** in a no-clean paste the metal salts and organometallic compounds end up trapped in the flux residue. Finer powder means more of them there ([[does-solder-particle-size-impact-electrical-reliability-no-clean-flux-residue-indium]]).
 - **Water-soluble fluxes** use water-soluble **organic acids and amine compounds** ([[differences-between-water-soluble-and-no-clean-solder-paste]]); JLCPCB names adipic, glutaric and citric acid ([[how-to-choose-the-best-flux-for-soldering-electronics-jlcpcb]]). **No-clean fluxes** use weak organic acids (pKa > 4.5) that decompose above ~250 °C, plus chelating agents ([[how-to-choose-the-best-flux-for-soldering-electronics-jlcpcb]]). Amine additives are proposed to speed the acid–oxide reaction ([[behavior-of-halide-free-carboxylic-acid-based-flux-ecs-2012]]).
-  - *Wording (corrected 2026-11-21):* this line used to call them "strong organic acids," following JLCPCB. That means stronger than the weak no-clean acids, not strong acids. With customers, say "organic acids and amines." Calling them "strong acids" is misleading and puts customers off a product we sell.
+  - *Wording (corrected 2026-11-21):* this line used to call them "strong organic acids," following JLCPCB. That means stronger than the weak no-clean acids, not strong acids. "Organic acids and amines" is the accurate term. Calling them "strong acids" is misleading.
 - **Halide activators** work faster but raise corrosion and electromigration risk. Since 2011, J-STD-004 heats the flux before the halide test so halogen activators decompose as they would in soldering ([[FluxChemistry]], [[FluxClassification]]).
 - **Activity (L/M/H)** is graded partly by the copper-mirror test: how much of a thin copper film the flux strips ([[back-to-the-basics-flux-mte-solutions-inc]]).
 

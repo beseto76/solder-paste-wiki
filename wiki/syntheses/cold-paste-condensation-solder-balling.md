@@ -3,7 +3,7 @@ title: "Opening Cold Paste: Condensation, Solder Balling, Graping, and the Shift
 type: synthesis
 tags: [storage, handling, condensation, solder-balling, graping, powder-type, customer-case]
 sources: [solder-paste-storage-handling-best-practices-indium-corporation, solder-paste-type-3-vs-type-4-vs-type-5-pcbcart, solder-paste-type-3-vs-type-4-vs-type-5, solder-paste-wikipedia, the-ipc-j-std-004-defines-solder-flux-classification-by-applying-several-different-test-results-to-a, ipc-smt-paste-printing-process-ipc-610-common-smt-paste-printing-defects-and-trouble-shoots, what-is-solder-paste-koki-company-limited]
-last_updated: 2026-11-21
+last_updated: 2026-12-13
 ---
 
 # Opening Cold Paste: Condensation, Solder Balling, Graping, and the Shift Supervisor
@@ -87,7 +87,7 @@ That has it backwards: stirring is what spread the moisture. Water can't be stir
 If the routine has run for months, something changed this week. Don't defend the paste, and don't blame the customer, until you've checked:
 - **The shipment.** How was it sent (cold packs, transit days, a weekend on a dock)? Was it refrigerated on arrival? Paste arriving above about 38 °C (100 °F) suggests damage in transit ([[solder-paste-storage-handling-best-practices-indium-corporation]]).
 - **What they saw opening it.** Mild flux separation is normal. Heavy separation, a crust or dry edges are red flags ([[StorageHandling]]).
-- **The lot.** Is it a new lot? Check the certificate of analysis and the expiry date (6–12 months refrigerated, [[what-is-solder-paste-koki-company-limited]]). Test a sample we kept from the same lot.
+- **The lot.** Is it a new lot? Check the certificate of analysis and the expiry date (6–12 months refrigerated, [[what-is-solder-paste-koki-company-limited]]). Ask the supplier to test a retained sample from the same lot.
 - **Their side.** The fridge temperature log, higher humidity this week, a new operator or shift, a new stencil, board lot or profile.
 - **Ask for** lot numbers, the arrival temperature, the fridge log, and one unopened jar from the same lot. Test it side by side with their opened jar.
 - **What to say:** "Let's check the shipment and the lot together." The handling routine is still a real risk; it may have finally built up past the failure point. Raise it after the shipment and lot have been cleared.

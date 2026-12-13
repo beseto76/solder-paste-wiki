@@ -3,12 +3,12 @@ title: "ROL0 vs. ROL1: Decoding the J-STD-004 Flux Designator"
 type: synthesis
 tags: [flux, j-std-004, j-std-001, halide, classification, customer-case, medical]
 sources: [back-to-the-basics-flux-mte-solutions-inc, flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac, j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder, choosing-the-correct-flux-types-and-their-advantages-disadvantages, deep-research-report-advanced-solder-paste-technology-powder-metallurgy-chemical-classification-rheo]
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 # ROL0 vs. ROL1: Decoding the J-STD-004 Flux Designator
 
-**Question answered:** A medical device customer writes: "Our spec calls out ROL0 flux. Your datasheet says your no-clean paste is ROL1. Can we use it?" What does each part of R-O-L-0 mean, which standard defines it, what does the 0 vs. 1 difference actually mean, and how should we answer?
+**Question answered:** A medical device maker's spec calls for ROL0 flux, but the datasheet of a no-clean paste says ROL1. Can that paste be used? What does each part of R-O-L-0 mean, which standard defines it, and what does the 0 vs. 1 difference actually mean?
 
 ## 1. What R-O-L-0 means
 
@@ -55,7 +55,7 @@ What the code does **not** tell you:
 | 2008 (J-STD-004B) | IC required, but unheated, so bound halogens are still missed |
 | 2011 (004B Amendment 1) | Per Warton, for cored wire: sample heated before measuring (IPC-TM-650 2.3.28.1), so halogen-containing ingredients break down the way they do during soldering |
 
-A flux labeled ROL0 under an older method could test as ROL1 today. Example: the source reports Nexus Nu-Clear as ROL0 (1995) → ROL0 (2004) → ROL1 (2008) → ROM1 (2011) ([[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]]). The source presents these as reclassifications from better tests, but it doesn't state that the formulation stayed the same. Ask which revision the customer's spec cites, and which revision our datasheet was tested to.
+A flux labeled ROL0 under an older method could test as ROL1 today. Example: the source reports Nexus Nu-Clear as ROL0 (1995) → ROL0 (2004) → ROL1 (2008) → ROM1 (2011) ([[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]]). The source presents these as reclassifications from better tests, but it doesn't state that the formulation stayed the same. Ask which revision the customer's spec cites, and which revision the paste's datasheet was tested to.
 
 **Halogen vs. halide.** A *halogen* is the element: fluorine, chlorine, bromine or iodine. A *halide* is that element as a negative ion (Cl⁻, Br⁻). Halides are what dissolve in moisture and corrode. A flux can carry halogen in two forms:
 - **Free ionic halide**, already an ion. Every method detects it.
@@ -63,9 +63,9 @@ A flux labeled ROL0 under an older method could test as ROL1 today. Example: the
 
 **Why the heated method matters.** In halogen-activated fluxes, reflow heat breaks the bond and releases the bound halogen as a halide on the board, which is how halogen-activated fluxes are designed to work. The source puts it as: they "do not turn into halides until the point of use when heat is applied." Heating the sample first measures the halide the board will actually see after soldering ([[j-std-004b-cored-solder-flux-flux-cored-lead-lead-free-solder]]).
 
-**This is a cored-wire source.** For paste, IPC-TM-650 2.3.28.1 only soaks the sample at 80 °C, far below reflow temperature, so it may not release bound halogens. Don't promise a customer that a "0" on a paste rules them out ([[flux-activity-copper-mirror-corrosion-tests]], open conflict).
+**This is a cored-wire source.** For paste, IPC-TM-650 2.3.28.1 only soaks the sample at 80 °C, far below reflow temperature, so it may not release bound halogens. Don't assume that a "0" on a paste rules them out ([[flux-activity-copper-mirror-corrosion-tests]], open conflict).
 
-## 3. Answer to the customer: not a straight yes
+## 3. Can the ROL1 paste be used? Not as the spec is written
 
 - **J-STD-001 itself would allow ROL1.** J-STD-001D §3.3 permits L0 and L1 fluxes of rosin, resin or organic composition, except that organic L1 can't be used for no-clean soldering ([[flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac]]). But the customer's own spec is stricter: it says ROL0. A customer spec overrides the general standard, so only the customer can approve ROL1. *J-STD-001D is the revision in the wiki's source. Check the revision the customer builds to.*
 - **There are two approval routes, and the customer picks one:**
@@ -74,10 +74,10 @@ A flux labeled ROL0 under an older method could test as ROL1 today. Example: the
 
   For a medical device, either one will need reliability evidence on their own assembly (SIR and electrochemical migration testing).
 
-**Suggested reply**
-1. "As written, no. Your spec requires ROL0 and our paste is ROL1, so it would need your approval as a deviation or an engineering change."
-2. Offer our **ROL0 paste** if we make one in the same alloy and powder type. It's a qualification candidate, not a drop-in replacement. A different flux still needs their qualification (print, reflow, SIR) and approval through their change control.
-3. If they still want this paste, offer the data a deviation would need:
+**What an accurate answer covers**
+1. As written, no. The spec requires ROL0 and the paste is ROL1, so the customer would have to approve a deviation or an engineering change.
+2. A **ROL0 paste** in the same alloy and powder type is the alternative. It's a qualification candidate, not a drop-in replacement. A different flux still needs their qualification (print, reflow, SIR) and approval through their change control.
+3. If they still want the ROL1 paste, a deviation would need this data:
    - The actual measured halide content, ideally well under the 0.5% maximum
    - Which J-STD-004 revision it was tested to
    - SIR, corrosion and electrochemical migration results
@@ -89,21 +89,21 @@ A flux labeled ROL0 under an older method could test as ROL1 today. Example: the
 
 ### A. A J-STD-001 contract manufacturer switching to a cheaper ORL1 no-clean
 
-> "We found a cheaper no-clean that's classified ORL1. Same activity as yours, it's L. We're switching."
+> "We found a cheaper no-clean that's classified ORL1. Same activity as our current one, it's L. We're switching."
 
-Push back on three points:
+Three problems with that reasoning:
 1. **The standard.** J-STD-001D §3.3 says organic L1 is not for no-clean soldering ([[flux-classification-part-1-interpretation-of-j-std-001-and-j-std-004-regarding-fluxes-eptac]]). A manufacturer building to J-STD-001 can't use ORL1 as a no-clean. *Check this against the J-STD-001 revision they actually build to; the wiki's source covers revision D.*
-2. **"Same activity" is wrong.** The L matches, but the 1 doesn't. ORL1 allows halide up to 0.5%; ours is in the 0 grade. Halide residue becomes mobile when moisture is present, and an OR paste has little or no rosin to encapsulate leftover activator.
-3. **Cost of ownership.** Halide residue under a no-clean process pushes them toward washing. That means a wash line, DI water and cleanliness testing, so the cheap paste stops being cheap. Any paste change also needs requalification on their boards (SIR, corrosion), plus their customer's approval if the spec names a designator. *(The cost framing is sales guidance from the session, not an ingested source; [[FluxChemistry]] has the cleaning-cost figures.)*
+2. **"Same activity" is wrong.** The L matches, but the 1 doesn't. ORL1 allows halide up to 0.5%; the current paste is in the 0 grade. Halide residue becomes mobile when moisture is present, and an OR paste has little or no rosin to encapsulate leftover activator.
+3. **Cost of ownership.** Halide residue under a no-clean process pushes them toward washing. That means a wash line, DI water and cleanliness testing, so the cheap paste stops being cheap. Any paste change also needs requalification on their boards (SIR, corrosion), plus their customer's approval if the spec names a designator. *(The cost framing comes from the session, not an ingested source; [[FluxChemistry]] has the cleaning-cost figures.)*
 
-### B. A 2005 competitor ROL0 datasheet vs. our ROL0
+### B. A 2005 ROL0 datasheet vs. a current ROL0
 
-> "Yours is ROL0 too, so they're equivalent."
+> "Both are ROL0, so they're equivalent."
 
 - **A 2005 datasheet most likely means J-STD-004A (2004).** That revision allowed silver chromate or IC. Per Warton, neither one detected bound halogens.
 - **The rules tightened afterwards.** IC became mandatory in 2008 (004B), and the extraction changed again in 2011 (Amendment 1). Retested today, the same paste could come out ROL1 or worse (see the Nexus Nu-Clear example in §2, which is a cored wire).
 - **The method number proves nothing by itself.** IPC-TM-650 2.3.28.1 is dated June 2004, so an older datasheet can cite it too. Ask for the J-STD-004 revision.
-- **Suggested line:** "Our ROL0 is classified to J-STD-004B Amendment 1 or later, which requires ion chromatography. A 2005 ROL0 was probably classified to J-STD-004A, which still allowed an older halide test. Ask the competitor for a current classification report." *Check which revision our own datasheet cites before saying this. Don't claim that our "0" rules out bound halogens. If that matters to the customer, offer a separate halogen test (EN 14582).*
+- **How to compare them fairly:** check which revision each datasheet cites. A ROL0 classified to J-STD-004B or later had to be tested by ion chromatography. A 2005 ROL0 was probably classified to J-STD-004A, which still allowed an older halide test, so ask its supplier for a current classification report. *Neither "0" rules out bound halogens. If that matters, ask for a separate halogen test (EN 14582).*
 - **Even with both tested the same way,** one code only means both pastes passed the same pass/fail tests. It doesn't make them equivalent in printing, wetting or residue.
 - **What to ask for:** the revision and halide method behind each ROL0, the measured halide value, and current SIR and corrosion data.
 
@@ -120,7 +120,7 @@ Push back on three points:
 
 - The "0" limit conflict is resolved: the two figures come from different revisions.
 - J-STD-004D is now named as the current revision.
-- The heated-test explanation is now limited to cored wire. The suggested line in §4B no longer implies that our "0" rules out bound halogens.
+- The heated-test explanation is now limited to cored wire. The comparison in §4B no longer implies that a "0" rules out bound halogens.
 - "IPC-TM-650 2.3.28.1 arrived in 2011" was wrong. The method is dated June 2004.
 
 ## Corrections (2026-11-25, from an external gap review)

@@ -3,7 +3,7 @@ title: "BGA Corner Failures: Head-in-Pillow vs. Non-Wet Open"
 type: synthesis
 tags: [bga, head-in-pillow, non-wet-open, warpage, wetting, failure-analysis, customer-case]
 sources: [rehology-wetting-characterizations-flux-smta-pdf, the-effect-of-thermal-cycling-profile-on-thermal-fatigue-performance-hybrid-homogeneous-resin-reinforced-lts-inemi]
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 # BGA Corner Failures: Head-in-Pillow vs. Non-Wet Open
@@ -24,7 +24,7 @@ Both concentrate at the corners because their common driver is **package warpage
 **Head-in-pillow**
 - Warpage delays contact between the corner balls and the paste until after the center balls have collapsed.
 - In the meantime the paste keeps heating in place and its flux is used up, so it can no longer remove enough oxide. When contact comes, the joint doesn't coalesce.
-- **The paste matters.** Intel simulated the delay by pre-heating the paste before a wetting test. One paste lost about an order of magnitude of wetting force after only 5 s, while another barely changed after 30 s. That ranking matched the pastes' production HiP rates.
+- **The paste matters.** Intel simulated the delay by pre-heating the paste before a wetting test. One paste lost about an order of magnitude of wetting force after only 5 s, while the best paste was unchanged at 5 s and had lost about a third by 30 s. That ranking matched the pastes' production HiP rates.
 - **Paste aging outweighs ball aging**, by Intel's conclusion. A 20 s paste delay raised wetting time 50%, while reflowing the ball twice showed no clear trend in wetting time. On wetting force the two were similar, about 5–6% each *(corrected 2026-12-12: this bullet compared the delay's time effect with the ball's force effect)*. So look first for a paste that keeps its activity through the delay ([[WettingBehavior]], [[flux-oxide-removal-vs-prevention]]).
 
 **Non-wet open**

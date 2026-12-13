@@ -428,3 +428,8 @@ Parse recent entries: `grep "^## \[" wiki/log.md | tail -10`
 - Reviewer points not adopted: "unsupported" or "unverifiable" verdicts on figures the raw sources confirm (70% bridging, first two boards, 0.01 mm SPI offset, NSMD volume, 20 s pre-heat, NWO 0 in 50 vs. 10%); the replacement text; calculators, ROI model and property matrix.
 - NASA check: Ghaffarian's IPC-9701A comments support "better or worse depending on package and cycle". The 2008 JPL/Celestica paper and the 2025 HALT guide don't rank lead-free against tin-lead.
 - Still unsourced: dewetting, slump during placement, placement force, paste-to-paste voiding comparison.
+
+## [2026-12-13] edit | Neutral wording and Head-in-Pillow figure
+- `qfp-bridging-shift-drift` and `rol0-vs-rol1-flux-designator` reworded to a neutral voice. One line each in `flux-oxide-removal-vs-prevention` and `cold-paste-condensation-solder-balling` too.
+- **Error corrected:** the best paste in the Intel pre-heat test did not "barely change" after 30 s. Table 4 gives 0.95 → 0.96 (5 s) → 0.61 (30 s), a loss of about a third. Fixed in the Intel source page, `WettingBehavior`, `bga-corner-hip-vs-nwo` and `defects-by-process-root-causes`.
+- Page text stored in `graph/` refreshed for the edited pages. Links between pages are unchanged.

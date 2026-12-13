@@ -3,12 +3,12 @@ title: "Diagnosing 0.5 mm QFP Bridging That Worsens Over the Shift"
 type: synthesis
 tags: [bridging, slump, rheology, stencil-life, qfp, customer-case, troubleshooting]
 sources: [e39-s05-03-timothy-o-neil-pdf, solder-paste-wikipedia, how-to-select-solder-paste-flux-pcbcart, optimizing-type-7-solder-paste-formulation-and-compatibility-with-assembly-technology-for-sub-75um-s, solder-paste-storage-handling-best-practices-indium-corporation, 43-thesolderpasteprintingprocess-criticalparameters-defectscenarios-specifications-andcostreduction-]
-last_updated: 2026-10-24
+last_updated: 2026-12-13
 ---
 
 # Diagnosing 0.5 mm QFP Bridging That Worsens Over the Shift
 
-**Question answered:** A customer's process engineer reports bridging on a 0.5 mm-pitch QFP. It isn't on every board and gets worse as the shift goes on. Our paste is "the only thing we changed last month." What do you ask before defending the paste? What does a clean SPI plus a fresh-paste fix tell you? Does a 28 °C print room matter? Where do you push back, what do you ask the lab, and what should the line do tonight?
+**Question answered:** A process engineer reports bridging on a 0.5 mm-pitch QFP. It isn't on every board and gets worse as the shift goes on. A new solder paste is "the only thing we changed last month." What should be asked before blaming or clearing the paste? What does a clean SPI plus a fresh-paste fix tell you? Does a 28 °C print room matter? What should be challenged, what should a lab compare, and what should the line do tonight?
 
 ## The clue to start from
 "Worse as the shift goes on" invites the guess that the paste is drying out on the stencil. But drying thickens paste, and thicker paste bridges *less*. In one DOE, aged paste gave 0 bridges where fresh paste gave 17 at the same fine spacing ([[e39-s05-03-timothy-o-neil-pdf]], [[SolderPasteRheology]]). A rising bridge rate points to something *building up* or *thinning out* over the shift.
@@ -33,23 +33,23 @@ last_updated: 2026-10-24
   - The afternoon peak matches "worse as the shift goes on", and it coincides with the longest-worked paste.
   - Heat also speeds solvent loss, which thickens paste and would *reduce* slump. Bridging rises anyway, so the thinning effects win.
 
-## 3. Where to push back, and where not
-**Push back on these, with data:**
+## 3. What to challenge, and what not to dismiss
+**Challenge these, with data:**
 - **"Only change, therefore cause."** Timing isn't mechanism. The evidence shows *how* it fails (working-life slump), not that the paste is defective.
 - **The 28 °C print room.** It is above the paste's handling range and would push any paste toward slump.
 - **Topping up instead of replacing.** Worked paste never leaves the stencil ([[StorageHandling]]).
 
-**Don't push back on this:** our paste may really be the cause even if it is "in spec". The standard slump test checks fresh paste at standard conditions, pass/fail. It says nothing about paste after 8 hours of squeegee work at 28 °C. The property that would explain a new paste failing where the old one didn't is **slump resistance over working life at elevated temperature**: how fast structure recovers after shear, how much the flux thins with heat, moisture uptake, and metal load.
+**Don't dismiss this:** the new paste may really be the cause even if it is "in spec". The standard slump test checks fresh paste at standard conditions, pass/fail. It says nothing about paste after 8 hours of squeegee work at 28 °C. The property that would explain a new paste failing where the old one didn't is **slump resistance over working life at elevated temperature**: how fast structure recovers after shear, how much the flux thins with heat, moisture uptake, and metal load.
 
-## 4. What to ask the lab to compare
-Old paste vs. our paste **from the customer's actual lot**, aged under the customer's conditions:
+## 4. What a lab should compare
+The old paste vs. the new paste **from the lot used on the line**, aged under that line's conditions:
 
 | Test | What it settles |
 |---|---|
-| Viscosity at 22, 25 and 28 °C | Does ours thin faster with heat? |
-| Simulated stencil day: continuous working at 28 °C and line humidity, sampled at 0/4/8 h for viscosity, structure recovery and moisture gain | Does ours break down or absorb water faster? |
+| Viscosity at 22, 25 and 28 °C | Does the new paste thin faster with heat? |
+| Simulated stencil day: continuous working at 28 °C and line humidity, sampled at 0/4/8 h for viscosity, structure recovery and moisture gain | Does the new paste break down or absorb water faster? |
 | Cold and hot slump, fresh vs. 8 h aged, recording the **smallest gap that bridges**, not pass/fail | Real margin, not just compliance |
-| Print and reflow on a 0.5 mm QFP pattern with the customer's profile, fresh vs. aged | Direct reproduction of the complaint |
+| Print and reflow on a 0.5 mm QFP pattern with the line's own profile, fresh vs. aged | Direct reproduction of the complaint |
 | Metal content and powder size on both lots | Rules out an off-spec lot |
 
 Viscosity, slump and working life are the documented paste properties ([[SolderPasteRheology]], [[solder-paste-wikipedia]]). The test plan itself is a recommendation, not taken from a source.
