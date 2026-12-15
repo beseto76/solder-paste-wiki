@@ -433,3 +433,8 @@ Parse recent entries: `grep "^## \[" wiki/log.md | tail -10`
 - `qfp-bridging-shift-drift` and `rol0-vs-rol1-flux-designator` reworded to a neutral voice. One line each in `flux-oxide-removal-vs-prevention` and `cold-paste-condensation-solder-balling` too.
 - **Error corrected:** the best paste in the Intel pre-heat test did not "barely change" after 30 s. Table 4 gives 0.95 → 0.96 (5 s) → 0.61 (30 s), a loss of about a third. Fixed in the Intel source page, `WettingBehavior`, `bga-corner-hip-vs-nwo` and `defects-by-process-root-causes`.
 - Page text stored in `graph/` refreshed for the edited pages. Links between pages are unchanged.
+
+## [2026-12-15] edit | ROL1 and RoHS page in a neutral voice
+- `rol1-halides-vs-rohs`: the two draft customer replies in sections 4 and 5 replaced with neutral guidance on which document settles each question. Index line updated to match.
+- **Claim removed:** the second draft said a paste "already meets RoHS" without checking its alloy or declaration.
+- Page text stored in `graph/` refreshed. Links between pages are unchanged.
